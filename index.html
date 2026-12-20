@@ -2,6 +2,8 @@
 <html lang="ru">
   <head>
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Список публикаций по проекту СФЕРА (1972–2026): статьи, препринты, конференции, DOI, arXiv и PDF.">
     <title>Список публикаций по проекту СФЕРА</title>
     <!-- Yandex.Metrika counter -->
     <script type="text/javascript" >
@@ -27,69 +29,8 @@
     <!-- <link rel="icon" href="images/favicons/icon.svg" type="image/svg+xml"> -->
     <link rel="apple-touch-icon" href="images/favicons/apple-touch-icon.png">  <!-- 180×180 -->
     <link rel="manifest" href="site.webmanifest">
-
-    <style>
-      body {
-        background-color: rgb(252, 252, 254);
-      }
-      main {
-        margin-left: 1em;
-        margin-right: 1em;
-      }
-      h1 {
-        text-align: center;
-      }
-      hr {
-        width: 50em;
-      }
-      .article {
-        border-width: 1px;
-        border-color: aqua;
-        padding-top: 2px;
-        padding-left: 10px;
-        padding-right: 10px;
-        padding-bottom: 5px;
-        border-radius:  10px;
-        background-color: aliceblue;
-      }
-      .edn {
-        background-color: rgb(214, 214, 192);
-      }
-      .doi {
-        background-color: rgb(214, 214, 192);
-      }
-      .arXiv {
-        background-color: rgb(223, 223, 204);
-      }
-      .pdf {
-        background-color: rgb(230, 230, 224);
-      }
-      .ads{
-        background-color: rgb(214, 214, 197);
-      }
-      .online{
-        background-color: rgb(222, 222, 213);        
-      }
-      .sharedit {
-        background-color: beige;        
-      }
-      .other {
-        background-color: beige;
-      }
-      footer {
-        background-color: rgb(180, 180, 181);
-        font-family: 'Play', sans-serif;
-        display:flex;
-        flex-wrap:inherit;
-        margin-left: 0px;
-        margin-right: 0px;
-        padding-left: 2em;
-        padding-top: 10px; padding-bottom: 10px;
-        text-decoration: none;
-        text-underline-offset: 10px;
-      }
-    </style>
-  </head>
+    <link rel="stylesheet" href="styles.css">
+</head>
   <body>
 
     <header>
@@ -97,39 +38,22 @@
     <!--  <address>Елена<br></address> -->
     </header>
     <main>
-<!-- шаблон 
-<p class="article">
 
-  / 
-  // 
-  <br class="inline">
-  <a href="./Papers/Publications/preprints/" target="_blank" rel="noopener noreferrer"><button>draft</button></a>
-
-  <a href="./Papers/Publications/" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: *****</button></a> 
-  <a href="https://arxiv.org/abs/" target="_blank" rel="noopener noreferrer"><button class="arXiv">arXiv.</button></a>
-  <a href="" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
-  <a href="https://rdcu.be/" target="_blank" rel="noopener noreferrer"><button class="sharedit">SharedIt pdf</button></a>
-  <a href="https://www.elibrary.ru/item.asp?id=" target="_blank" rel="noopener noreferrer"><button class="edn">EDN: ****</button></a>
-
--->
-</p>
-
-  <hr>
+<hr>
   <h2>2026 г.</h2>
 
 <p class="article">Сверх-широкоугольный детектор образов ЧС ШАЛ с высоким угловым разрешением для проекта СФЕРА
   / Д. В. Чернов, Д. А. Подгрудков, Д. А. Радёвкин, В. И. Оседло, Е. А. Бонвеч, В. И. Галкин, М. Д. Зива, В. А. Иванов, Т. А. Колодкин, Н. О. Овчаренко, Т. М. Роганова, О. В. Черкесова, и А. А. Минаков
   // Ядерная физика, 2026, Принято в печать.
-  <br class="inline">
-  <a href="./Papers/Publications/preprints/Preprint_2026_YadFiz_Chernov_Сверхширокоугольный_дет_СФЕРА.pdf" target="_blank" rel="noopener noreferrer"><button>draft</button></a>
+  <br>
+  <a class="btn draft" href="./Papers/Publications/preprints/Preprint_2026_YadFiz_Chernov_Сверхширокоугольный_дет_СФЕРА.pdf" target="_blank" rel="noopener noreferrer">draft</a>
 <!-- 
-  <a href="./Papers/Publications/" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: *****</button></a> 
-  <a href="https://arxiv.org/abs/" target="_blank" rel="noopener noreferrer"><button class="arXiv">arXiv.</button></a>
-  <a href="" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
-  <a href="https://rdcu.be/" target="_blank" rel="noopener noreferrer"><button class="sharedit">SharedIt pdf</button></a>
-  <a href="https://www.elibrary.ru/item.asp?id=" target="_blank" rel="noopener noreferrer"><button class="edn">EDN: ****</button></a>
+  <a class="btn pdf" href="./Papers/Publications/" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/" target="_blank" rel="noopener noreferrer">DOI: *****</a> 
+  <a class="btn arXiv" href="https://arxiv.org/abs/" target="_blank" rel="noopener noreferrer">arXiv.</a>
+  <a class="btn online" href="" target="_blank" rel="noopener noreferrer">online</a>
+  <a class="btn sharedit" href="https://rdcu.be/" target="_blank" rel="noopener noreferrer">SharedIt pdf</a>
+  <a class="btn edn" href="https://www.elibrary.ru/item.asp?id=" target="_blank" rel="noopener noreferrer">EDN: ****</a>
 
 -->
 </p>
@@ -138,15 +62,15 @@
 <p class="article">Эффективное моделирование черенковского излучения ШАЛ: модификация CORSIKA для проекта СФЕРА-3
   / Е. А. Бонвеч, М. Д. Зива, В. И. Галкин, В. А. Иванов, Т. А. Колодкин, Н. О. Овчаренко, Д. А. Подгрудков, Т. М. Роганова, О. В. Черкесова, и Д. В. Чернов
   // Ядерная физика, 2026, Принято в печать.
-  <br class="inline">
-  <a href="./Papers/Publications/preprints/Preprint_2026_YadFiz_Bonvech_CORSIKA_for_SPHERE_rus_v2.pdf" target="_blank" rel="noopener noreferrer"><button>draft</button></a>
+  <br>
+  <a class="btn draft" href="./Papers/Publications/preprints/Preprint_2026_YadFiz_Bonvech_CORSIKA_for_SPHERE_rus_v2.pdf" target="_blank" rel="noopener noreferrer">draft</a>
 <!-- 
-  <a href="./Papers/Publications/" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: *****</button></a> 
-  <a href="https://arxiv.org/abs/" target="_blank" rel="noopener noreferrer"><button class="arXiv">arXiv.</button></a>
-  <a href="" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
-  <a href="https://rdcu.be/" target="_blank" rel="noopener noreferrer"><button class="sharedit">SharedIt pdf</button></a>
-  <a href="https://www.elibrary.ru/item.asp?id=" target="_blank" rel="noopener noreferrer"><button class="edn">EDN: ****</button></a>
+  <a class="btn pdf" href="./Papers/Publications/" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/" target="_blank" rel="noopener noreferrer">DOI: *****</a> 
+  <a class="btn arXiv" href="https://arxiv.org/abs/" target="_blank" rel="noopener noreferrer">arXiv.</a>
+  <a class="btn online" href="" target="_blank" rel="noopener noreferrer">online</a>
+  <a class="btn sharedit" href="https://rdcu.be/" target="_blank" rel="noopener noreferrer">SharedIt pdf</a>
+  <a class="btn edn" href="https://www.elibrary.ru/item.asp?id=" target="_blank" rel="noopener noreferrer">EDN: ****</a>
 
 -->
 </p>
@@ -155,16 +79,16 @@
 <p class="article">РЕЗУЛЬТАТЫ ПРОЕКТА ОПТИМИЗАЦИИ СФЕРА-3
   / В. А. Иванов, В. И. Галкин, Т. А. Колодкин, Е. А. Бонвеч, М. Д. Зива, Н. О. Овчаренко, Д. А. Подгрудков, Т. М. Роганова, О. В. Черкесова, Д. В. Чернов
   // Известия Российской академии наук. Серия физическая, 2026, Принято в печать.
-  <br class="inline">
-  <a href="./Papers/Publications/preprints/Preprint_2026_IzvFiz_Ivanov_Results.pdf" target="_blank" rel="noopener noreferrer"><button>draft</button></a>
+  <br>
+  <a class="btn draft" href="./Papers/Publications/preprints/Preprint_2026_IzvFiz_Ivanov_Results.pdf" target="_blank" rel="noopener noreferrer">draft</a>
 <!--  
  <Заключение 6517 от 29.09.2026> 
-  <a href="./Papers/Publications/" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: *****</button></a> 
-  <a href="https://arxiv.org/abs/" target="_blank" rel="noopener noreferrer"><button class="arXiv">arXiv.</button></a>
-  <a href="" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
-  <a href="https://rdcu.be/" target="_blank" rel="noopener noreferrer"><button class="sharedit">SharedIt pdf</button></a>
-  <a href="https://www.elibrary.ru/item.asp?id=" target="_blank" rel="noopener noreferrer"><button class="edn">EDN: ****</button></a>
+  <a class="btn pdf" href="./Papers/Publications/" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/" target="_blank" rel="noopener noreferrer">DOI: *****</a> 
+  <a class="btn arXiv" href="https://arxiv.org/abs/" target="_blank" rel="noopener noreferrer">arXiv.</a>
+  <a class="btn online" href="" target="_blank" rel="noopener noreferrer">online</a>
+  <a class="btn sharedit" href="https://rdcu.be/" target="_blank" rel="noopener noreferrer">SharedIt pdf</a>
+  <a class="btn edn" href="https://www.elibrary.ru/item.asp?id=" target="_blank" rel="noopener noreferrer">EDN: ****</a>
 -->
 </p>  
 
@@ -172,16 +96,16 @@
 <p class="article">ВОЗМОЖНОСТИ ИСПОЛЬЗОВАНИЯ СВЕРХШИРОКОУГОЛЬНОГО ДЕТЕКТОРА ЧЕРЕНКОВСКОГО СВЕТА ШАЛ ДЛЯ ИЗУЧЕНИЯ МАССОВОГО СОСТАВА ПКЛ ВЫШЕ 1 ПЭВ 
   / Д. В. Чернов, Е. А. Бонвеч, В. И. Галкин, В. А. Иванов, М. Д. Зива, Т. А. Колодкин, Н. О. Овчаренко, Д. А. Подгрудков, Д.А. Радёвкин, Т. М. Роганова, О. В. Черкесова
   // Известия Российской академии наук. Серия физическая, 2026, Принято в печать.
-  <br class="inline">
-  <a href="./Papers/Publications/preprints/Preprint_2026_IzvFiz_Чернов_ВККЛ2026_v3.pdf" target="_blank" rel="noopener noreferrer"><button>draft</button></a>
+  <br>
+  <a class="btn draft" href="./Papers/Publications/preprints/Preprint_2026_IzvFiz_Чернов_ВККЛ2026_v3.pdf" target="_blank" rel="noopener noreferrer">draft</a>
 <!--  
  <Заключение 6517 от 29.09.2026> 
-  <a href="./Papers/Publications/" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: *****</button></a> 
-  <a href="https://arxiv.org/abs/" target="_blank" rel="noopener noreferrer"><button class="arXiv">arXiv.</button></a>
-  <a href="" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
-  <a href="https://rdcu.be/" target="_blank" rel="noopener noreferrer"><button class="sharedit">SharedIt pdf</button></a>
-  <a href="https://www.elibrary.ru/item.asp?id=" target="_blank" rel="noopener noreferrer"><button class="edn">EDN: ****</button></a>
+  <a class="btn pdf" href="./Papers/Publications/" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/" target="_blank" rel="noopener noreferrer">DOI: *****</a> 
+  <a class="btn arXiv" href="https://arxiv.org/abs/" target="_blank" rel="noopener noreferrer">arXiv.</a>
+  <a class="btn online" href="" target="_blank" rel="noopener noreferrer">online</a>
+  <a class="btn sharedit" href="https://rdcu.be/" target="_blank" rel="noopener noreferrer">SharedIt pdf</a>
+  <a class="btn edn" href="https://www.elibrary.ru/item.asp?id=" target="_blank" rel="noopener noreferrer">EDN: ****</a>
 -->
 </p>  
 
@@ -189,16 +113,16 @@
 <p class="article">ФИЗИЧЕСКИ ИНТЕРПРЕТИРУЕМЫЙ КРИТЕРИЙ МАССОВОГО СОСТАВА ПРОЕКТА СФЕРА-3
   / В. И. Галкин, Е. А. Бонвеч, М. Д. Зива, В. А. Иванов, Т. А. Колодкин, Н. О. Овчаренко, Д. А. Подгрудков, Т. М. Роганова, О. В. Черкесова, Д. В. Чернов
   // Известия Российской академии наук. Серия физическая, 2026, Принято в печать.
-  <br class="inline">
-  <a href="./Papers/Publications/preprints/Preprint_2026_IzvFiz_Galkin_criterion_ru.pdf" target="_blank" rel="noopener noreferrer"><button>draft</button></a>
+  <br>
+  <a class="btn draft" href="./Papers/Publications/preprints/Preprint_2026_IzvFiz_Galkin_criterion_ru.pdf" target="_blank" rel="noopener noreferrer">draft</a>
 <!--  
  <Заключение 6517 от 29.09.2026> 
-  <a href="./Papers/Publications/" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: *****</button></a> 
-  <a href="https://arxiv.org/abs/" target="_blank" rel="noopener noreferrer"><button class="arXiv">arXiv.</button></a>
-  <a href="" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
-  <a href="https://rdcu.be/" target="_blank" rel="noopener noreferrer"><button class="sharedit">SharedIt pdf</button></a>
-  <a href="https://www.elibrary.ru/item.asp?id=" target="_blank" rel="noopener noreferrer"><button class="edn">EDN: ****</button></a>
+  <a class="btn pdf" href="./Papers/Publications/" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/" target="_blank" rel="noopener noreferrer">DOI: *****</a> 
+  <a class="btn arXiv" href="https://arxiv.org/abs/" target="_blank" rel="noopener noreferrer">arXiv.</a>
+  <a class="btn online" href="" target="_blank" rel="noopener noreferrer">online</a>
+  <a class="btn sharedit" href="https://rdcu.be/" target="_blank" rel="noopener noreferrer">SharedIt pdf</a>
+  <a class="btn edn" href="https://www.elibrary.ru/item.asp?id=" target="_blank" rel="noopener noreferrer">EDN: ****</a>
 
 -->
 </p>  
@@ -206,9 +130,9 @@
 <p class="article">Система локальных критериев для разделения ШАЛ по массам первичных частиц на основании длин большой оси образов в детекторе углового распределения черенковского света установки СФЕРА-3
   / О. В. Черкесова, В. И. Галкин
   // Ученые записки физического факультета Московского Университета. 2026. № 1. 2610805
-  <br class="inline">
-  <a href="./Papers/Publications/2026_UZ_2610805_Cherkesova.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="https://uzmu.phys.msu.ru/abstract/2026/1/2610805/" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2026_UZ_2610805_Cherkesova.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn online" href="https://uzmu.phys.msu.ru/abstract/2026/1/2610805/" target="_blank" rel="noopener noreferrer">online</a>
   <!--
   <Заключение xxx от xx.xx.2026>   
   -->
@@ -219,16 +143,16 @@
   Parallel Version of CORSIKA Code with Cherenkov Option for SPHERE-3 Project
   / M.D. Ziva, V.I. Galkin, E.A. Bonvech, O.V. Cherkesova, D.V. Chernov, V.A. Ivanov, T.A. Kolodkin, N.O. Ovcharenko, D.A. Podgrudkov, and T.M. Roganova
   // arxiv.org:2603.09021
-  <br class="inline">
-  <a href="./Papers/Publications/preprints/Preprint_2026_Lobachevskii_Ziva_parallel.pdf" target="_blank" rel="noopener noreferrer"><button>draft</button></a>
-  <a href="https://arxiv.org/abs/2603.09021" target="_blank" rel="noopener noreferrer"><button class="arXiv">arXiv.2603.09021</button></a>
+  <br>
+  <a class="btn draft" href="./Papers/Publications/preprints/Preprint_2026_Lobachevskii_Ziva_parallel.pdf" target="_blank" rel="noopener noreferrer">draft</a>
+  <a class="btn arXiv" href="https://arxiv.org/abs/2603.09021" target="_blank" rel="noopener noreferrer">arXiv.2603.09021</a>
   <!--
   <Заключение 6071 от 10.03.2026> 
   Lobachevskii Journal of Mathematics, Sent to, 28.02.2026
-  <a href="./Papers/Publications/" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: *****</button></a> 
-  <a href="" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
-  <a href="https://rdcu.be/" target="_blank" rel="noopener noreferrer"><button class="sharedit">SharedIt pdf</button></a>
+  <a class="btn pdf" href="./Papers/Publications/" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/" target="_blank" rel="noopener noreferrer">DOI: *****</a> 
+  <a class="btn online" href="" target="_blank" rel="noopener noreferrer">online</a>
+  <a class="btn sharedit" href="https://rdcu.be/" target="_blank" rel="noopener noreferrer">SharedIt pdf</a>
   -->
 </p>
 
@@ -237,17 +161,17 @@
   A Multi-Level Parallel Pipeline for SPHERE-3 Detector Simulation: From EAS Generation to Image Approximation
   / V. A. Ivanov, V.I. Galkin, E.A. Bonvech, O.V. Cherkesova, D.V. Chernov, T.A. Kolodkin, N.O. Ovcharenko, D.A. Podgrudkov, T.M. Roganova and M. D. Ziva  
   // Lobachevskii Journal of Mathematics, 2026, Vol.47, No. 8, pp. 3659-3672. Sent to, 27.02.2026
-  <br class="inline">
-  <a href="./Papers/Publications/2026_LOJM3659_Ivanov_S1995080226619326.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.1134/S1995080226619326" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.1134/S1995080226619326</button></a> 
-  <a href="https://arxiv.org/abs/2603.09017" target="_blank" rel="noopener noreferrer"><button class="arXiv">arXiv.2603.09017</button></a>
-  <a href="https://link.springer.com/article/10.1134/S1995080226619326" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
-  <a href="https://rdcu.be/11D9pHutE3ea" target="_blank" rel="noopener noreferrer"><button class="sharedit">SharedIt pdf</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2026_LOJM3659_Ivanov_S1995080226619326.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.1134/S1995080226619326" target="_blank" rel="noopener noreferrer">DOI: 10.1134/S1995080226619326</a> 
+  <a class="btn arXiv" href="https://arxiv.org/abs/2603.09017" target="_blank" rel="noopener noreferrer">arXiv.2603.09017</a>
+  <a class="btn online" href="https://link.springer.com/article/10.1134/S1995080226619326" target="_blank" rel="noopener noreferrer">online</a>
+  <a class="btn sharedit" href="https://rdcu.be/11D9pHutE3ea" target="_blank" rel="noopener noreferrer">SharedIt pdf</a>
   
   <!--
   <Заключение 6072 от 10.03.2026> 
-  <a href="./Papers/Publications/preprints/Proof_2026_LobJMat_2661932_Ivanov.pdf" target="_blank" rel="noopener noreferrer"><button>corr</button></a>
-  <a href="./Papers/Publications/preprints/Preprint_2026_Lobachevskii_Ivanov_model.pdf" target="_blank" rel="noopener noreferrer"><button>draft</button></a>
+  <a class="btn corr" href="./Papers/Publications/preprints/Proof_2026_LobJMat_2661932_Ivanov.pdf" target="_blank" rel="noopener noreferrer">corr</a>
+  <a class="btn draft" href="./Papers/Publications/preprints/Preprint_2026_Lobachevskii_Ivanov_model.pdf" target="_blank" rel="noopener noreferrer">draft</a>
   -->
 </p>
 
@@ -256,30 +180,30 @@
   ОЦЕНКА ВОЗМОЖНОСТЕЙ ТЕЛЕСКОПА СФЕРА-3 ПО ОПРЕДЕЛЕНИЮ ПАРАМЕТРОВ ПЕРВИЧНОЙ ЧАСТИЦЫ ШАЛ
   / Е. А. Бонвеч, О. В. Черкесова, Д. В. Чернов, Е. Л. Энтина, В. И. Галкин, В. А. Иванов, Т. А. Колодкин, Н. О. Овчаренко, Д. А. Подгрудков, Т. М. Роганова, М. Д. Зива
   // Ядерная физика и инжиниринг, 2026, том 17, № 2, с. 280–288.
-  <br class="inline">
-  <a href="./Papers/Publications/2026_YadFEn_2601004_Bonvech.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.56304/S2079562926010045" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.56304/S2079562926010045</button></a> 
-  <a href="https://www.elibrary.ru/item.asp?id=83217448" target="_blank" rel="noopener noreferrer"><button class="edn">EDN: GSKKNE</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2026_YadFEn_2601004_Bonvech.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.56304/S2079562926010045" target="_blank" rel="noopener noreferrer">DOI: 10.56304/S2079562926010045</a> 
+  <a class="btn edn" href="https://www.elibrary.ru/item.asp?id=83217448" target="_blank" rel="noopener noreferrer">EDN: GSKKNE</a>
 <!-- 
   <Заключение 5696 от 09.09.2025> 
-  <a href="./Papers/Publications/preprints/Preprint_2026_YadFEn_2601004_BonvechKOR_.pdf" target="_blank" rel="noopener noreferrer"><button>draft</button></a>
+  <a class="btn draft" href="./Papers/Publications/preprints/Preprint_2026_YadFEn_2601004_BonvechKOR_.pdf" target="_blank" rel="noopener noreferrer">draft</a>
   -->
-  <br class="inline">
+  <br>
   Перевод:
-  <br class="inline">
+  <br>
   Estimation of the capabilities of the SPHERE-3 Cherenkov telescope for determining the parameters of the primary cosmic particle
   / E. A. Bonvech, O. V. Cherkesova, D. V. Chernov, E. L. Entina, V. I. Galkin, V. A. Ivanov, T. A. Kolodkin, N. O. Ovcharenko, D. A. Podgrudkov, T. M. Roganova, and M. D. Ziva
   // Physics of Atomic Nuclei, 2025, Vol. 88, No. 12, pp. 2522–2528.
-  <br class="inline">
-  <a href="./Papers/Publications/2025_PHAN_Bonvech_2522_S1063778825100023.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.1134/S1063778825100023" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.1134/S1063778825100023</button></a> 
-  <a href="https://arxiv.org/abs/2507.17899" target="_blank" rel="noopener noreferrer"><button class="arXiv">arXiv.2507.17899</button></a>
-  <a href="https://link.springer.com/article/10.1134/S1063778825100023" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
-  <a href="https://rdcu.be/e6QNJ" target="_blank" rel="noopener noreferrer"><button class="sharedit">SharedIt pdf</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2025_PHAN_Bonvech_2522_S1063778825100023.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.1134/S1063778825100023" target="_blank" rel="noopener noreferrer">DOI: 10.1134/S1063778825100023</a> 
+  <a class="btn arXiv" href="https://arxiv.org/abs/2507.17899" target="_blank" rel="noopener noreferrer">arXiv.2507.17899</a>
+  <a class="btn online" href="https://link.springer.com/article/10.1134/S1063778825100023" target="_blank" rel="noopener noreferrer">online</a>
+  <a class="btn sharedit" href="https://rdcu.be/e6QNJ" target="_blank" rel="noopener noreferrer">SharedIt pdf</a>
 <!--  
   <Заключение 5695 от 09.09.2025>
-  <a href="./Papers/Publications/preprints/Preprint_2025_NuclPhys2510002BonvechKOR.pdf" target="_blank" rel="noopener noreferrer"><button>corr</button></a>
-  <a href="./Papers/Publications/preprints/Preprint_2025_ISCRA_Bonvech.pdf" target="_blank" rel="noopener noreferrer"><button>draft</button></a>
+  <a class="btn corr" href="./Papers/Publications/preprints/Preprint_2025_NuclPhys2510002BonvechKOR.pdf" target="_blank" rel="noopener noreferrer">corr</a>
+  <a class="btn draft" href="./Papers/Publications/preprints/Preprint_2025_ISCRA_Bonvech.pdf" target="_blank" rel="noopener noreferrer">draft</a>
   -->
 </p>
 
@@ -288,32 +212,32 @@
   ПРОЕКТ НАЗЕМНОГО ШИРОКОУГОЛЬНОГО ЧЕРЕНКОВСКОГО ТЕЛЕСКОПА ДЛЯ ИЗУЧЕНИЯ МАССОВОГО СОСТАВА ПЕРВИЧНЫХ КОСМИЧЕСКИХ ЛУЧЕЙ В ОБЛАСТИ ЭНЕРГИЙ 1–1000 ПэВ
   / Д. В. Чернов, Е. А. Бонвеч, О. В. Черкесова, Е. Л. Энтина, В. И. Галкин, В. А. Иванов, Т. А. Колодкин, В. И. Оседло, Н. О. Овчаренко, Д. А. Подгрудков, Т. М. Роганова, М. Д. Зива
   // Ядерная физика и инжиниринг, 2026, том 17, № 2, с. 289–294.
-  <br class="inline">
-  <a href="./Papers/Publications/2026_YadFEn_2601006_Chernov.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.56304/S2079562926010069" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.56304/S2079562926010069</button></a> 
-  <a href="https://www.elibrary.ru/item.asp?id=83217450" target="_blank" rel="noopener noreferrer"><button class="edn">EDN: GEORSU</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2026_YadFEn_2601006_Chernov.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.56304/S2079562926010069" target="_blank" rel="noopener noreferrer">DOI: 10.56304/S2079562926010069</a> 
+  <a class="btn edn" href="https://www.elibrary.ru/item.asp?id=83217450" target="_blank" rel="noopener noreferrer">EDN: GEORSU</a>
 <!-- 
   <Заключение 5698 от 09.09.2025> 
-  <a href="./Papers/Publications/preprints/Preprint_2026_YadFEn_2601006_ChernovKOR.pdf" target="_blank" rel="noopener noreferrer"><button>draft</button></a>
-  <a href="" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
-  <a href="https://rdcu.be/" target="_blank" rel="noopener noreferrer"><button class="sharedit">SharedIt pdf</button></a>
+  <a class="btn draft" href="./Papers/Publications/preprints/Preprint_2026_YadFEn_2601006_ChernovKOR.pdf" target="_blank" rel="noopener noreferrer">draft</a>
+  <a class="btn online" href="" target="_blank" rel="noopener noreferrer">online</a>
+  <a class="btn sharedit" href="https://rdcu.be/" target="_blank" rel="noopener noreferrer">SharedIt pdf</a>
   -->
-  <br class="inline">
+  <br>
   Перевод:
-  <br class="inline">
+  <br>
   The project of a ground-based wide-angle EAS Cherenkov light imaging detector for PCR mass composition study in the 1-1000 PeV energy range  
   / D.V. Chernov, E.A. Bonvech, O.V. Cherkesova, E.L. Entina, V.I. Galkin, V.A. Ivanov, T.A. Kolodkin, V.I. Osedlo, N.O. Ovcharenko, D.A. Podgrudkov, T.M. Roganova, M.D. Ziva
   // Physics of Atomic Nuclei, 2025, Vol. 88, No 12, 2529-2533.
-  <br class="inline">
-  <a href="./Papers/Publications/2025_PHAN_Chernov_2529_S1063778825100060.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.1134/S1063778825100060" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.1134/S1063778825100060</button></a> 
-  <a href="https://arxiv.org/abs/2507.16097" target="_blank" rel="noopener noreferrer"><button class="arXiv">arXiv.2507.16097</button></a>
-  <a href="https://link.springer.com/article/10.1134/S1063778825100060" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
-  <a href="https://rdcu.be/e6QNN" target="_blank" rel="noopener noreferrer"><button class="sharedit">SharedIt pdf</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2025_PHAN_Chernov_2529_S1063778825100060.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.1134/S1063778825100060" target="_blank" rel="noopener noreferrer">DOI: 10.1134/S1063778825100060</a> 
+  <a class="btn arXiv" href="https://arxiv.org/abs/2507.16097" target="_blank" rel="noopener noreferrer">arXiv.2507.16097</a>
+  <a class="btn online" href="https://link.springer.com/article/10.1134/S1063778825100060" target="_blank" rel="noopener noreferrer">online</a>
+  <a class="btn sharedit" href="https://rdcu.be/e6QNN" target="_blank" rel="noopener noreferrer">SharedIt pdf</a>
   <!-- 
   <Заключение 5697 от 09.09.2025> 
-  <a href="./Papers/Publications/preprints/Preprint_2025_ISCRA_Chernov_Ground.pdf" target="_blank" rel="noopener noreferrer"><button>draft</button></a>
-  <a href="./Papers/Publications/preprints/Preprint_2025_NuclPhys2510006ChernovKOR.pdf" target="_blank" rel="noopener noreferrer"><button>corr</button></a>
+  <a class="btn draft" href="./Papers/Publications/preprints/Preprint_2025_ISCRA_Chernov_Ground.pdf" target="_blank" rel="noopener noreferrer">draft</a>
+  <a class="btn corr" href="./Papers/Publications/preprints/Preprint_2025_NuclPhys2510006ChernovKOR.pdf" target="_blank" rel="noopener noreferrer">corr</a>
   -->
 </p>
 
@@ -326,14 +250,14 @@
   Filtering of false EAS maxima using neural network methods in the SPHERE-3 experiment
   / E.L. Entina, D.A. Podgrudkov, T.A. Kolodkin, E.A. Bonvech, O.V. Cherkesova, D.V. Chernov, V.I. Galkin, V.A. Ivanov, N.O. Ovcharenko, T.M. Roganova, and M.D. Ziva
   // Moscow University Physics Bulletin, 2025, Vol. 80, Suppl. 3, pp. S1025-S1032.
-  <br class="inline">
-  <a href="./Papers/Publications/2025_MUPB_Entina_S0027134925702881.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.3103/S0027134925702881" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.3103/S0027134925702881</button></a> 
-  <a href="https://link.springer.com/article/10.3103/S0027134925702881" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2025_MUPB_Entina_S0027134925702881.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.3103/S0027134925702881" target="_blank" rel="noopener noreferrer">DOI: 10.3103/S0027134925702881</a> 
+  <a class="btn online" href="https://link.springer.com/article/10.3103/S0027134925702881" target="_blank" rel="noopener noreferrer">online</a>
   <!--
   <Заключение 5693 от 09.09.2025  Accepted 16.10.2025. Published 01.05.2026.> 
-  <a href="./Papers/Publications/preprints/Preprint_2025_dlcp2025_Entina_temp.pdf" target="_blank" rel="noopener noreferrer"><button>draft</button></a>
-  <a href="./Papers/Publications/preprints/Proof_2025_BPHM1025_Entina.pdf" target="_blank" rel="noopener noreferrer"><button>corr</button></a>
+  <a class="btn draft" href="./Papers/Publications/preprints/Preprint_2025_dlcp2025_Entina_temp.pdf" target="_blank" rel="noopener noreferrer">draft</a>
+  <a class="btn corr" href="./Papers/Publications/preprints/Proof_2025_BPHM1025_Entina.pdf" target="_blank" rel="noopener noreferrer">corr</a>
   -->
 </p>
 
@@ -341,16 +265,16 @@
   The results of the development of the SPHERE-3 detector for studying the PCR mass composition in the 1–1000 PeV energy range. The status of 2025.
   / D. V. Chernov, E. A. Bonvech, O. V. Cherkesova, E. L. Entina, V. I. Galkin, V. A. Ivanov, T. A. Kolodkin, N. O. Ovcharenko, D. A. Podgrudkov, T. M. Roganova, and M. D. Ziva
   // Physics of Atomic Nuclei, 2025, Vol. 88, Suppl. 3, pp. S23-S29.
-  <br class="inline">
-  <a href="./Papers/Publications/2025_PHAN_Chernov_S1063778825602239.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.1134/S1063778825602239" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.1134/S1063778825602239</button></a> 
-  <a href="https://arxiv.org/abs/2507.16106" target="_blank" rel="noopener noreferrer"><button class="arXiv">arXiv.2507.16106</button></a>
-  <a href="https://link.springer.com/article/10.1134/S1063778825602239" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
-  <a href="https://rdcu.be/fa8YD" target="_blank" rel="noopener noreferrer"><button class="sharedit">SharedIt pdf</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2025_PHAN_Chernov_S1063778825602239.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.1134/S1063778825602239" target="_blank" rel="noopener noreferrer">DOI: 10.1134/S1063778825602239</a> 
+  <a class="btn arXiv" href="https://arxiv.org/abs/2507.16106" target="_blank" rel="noopener noreferrer">arXiv.2507.16106</a>
+  <a class="btn online" href="https://link.springer.com/article/10.1134/S1063778825602239" target="_blank" rel="noopener noreferrer">online</a>
+  <a class="btn sharedit" href="https://rdcu.be/fa8YD" target="_blank" rel="noopener noreferrer">SharedIt pdf</a>
 <!--  
   <Заключение 5699 от 09.09.2025  published 01.04.2026>
-  <a href="./Papers/Publications/preprints/Preprint_2025_ISCRA_Chernov_Status.pdf" target="_blank" rel="noopener noreferrer"><button>draft</button></a>
-  <a href="./Papers/Publications/preprints/Proof_2025_NuclPhys2560223Chernov.pdf" target="_blank" rel="noopener noreferrer"><button>corr</button></a>
+  <a class="btn draft" href="./Papers/Publications/preprints/Preprint_2025_ISCRA_Chernov_Status.pdf" target="_blank" rel="noopener noreferrer">draft</a>
+  <a class="btn corr" href="./Papers/Publications/preprints/Proof_2025_NuclPhys2560223Chernov.pdf" target="_blank" rel="noopener noreferrer">corr</a>
   -->
 </p>
 
@@ -358,16 +282,16 @@
   Extensive Air Shower Registration at Two Depths with SPHERE-3 Detector
   / V. I. Galkin, E. A. Bonvech, D. V. Chernov, O. V. Cherkesova, E. L. Entina, V. A. Ivanov, T. A. Kolodkin, N. O. Ovcharenko, D. A. Podgrudkov, T. M. Roganova, and M. D. Ziva
   // Physics of Atomic Nuclei, 2025, Vol. 88, No.5, pp. 901-905.
-  <br class="inline">
-  <a href="./Papers/Publications/2025_PHAN_Galkin_901_S1063778825601787.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.1134/S1063778825601787" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.1134/S1063778825601787</button></a> 
-  <a href="https://arxiv.org/abs/2507.16103" target="_blank" rel="noopener noreferrer"><button class="arXiv">arXiv.2507.16103 </button></a>
-  <a href="https://link.springer.com/article/10.1134/S1063778825601787" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
-  <a href="https://rdcu.be/e28rW" target="_blank" rel="noopener noreferrer"><button class="sharedit">SharedIt pdf</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2025_PHAN_Galkin_901_S1063778825601787.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.1134/S1063778825601787" target="_blank" rel="noopener noreferrer">DOI: 10.1134/S1063778825601787</a> 
+  <a class="btn arXiv" href="https://arxiv.org/abs/2507.16103" target="_blank" rel="noopener noreferrer">arXiv.2507.16103 </a>
+  <a class="btn online" href="https://link.springer.com/article/10.1134/S1063778825601787" target="_blank" rel="noopener noreferrer">online</a>
+  <a class="btn sharedit" href="https://rdcu.be/e28rW" target="_blank" rel="noopener noreferrer">SharedIt pdf</a>
 <!-- 
   <Заключение 5701 от 09.09.2025. Published 09.02.2026.> 
-  <a href="./Papers/Publications/preprints/Preprint_2025_ZCh_Galkin.pdf" target="_blank" rel="noopener noreferrer"><button>draft</button></a>
-  <a href="./Papers/Publications/preprints/Proof_2025_NuclPhys2560178Galkin.pdf" target="_blank" rel="noopener noreferrer"><button>corr</button></a>
+  <a class="btn draft" href="./Papers/Publications/preprints/Preprint_2025_ZCh_Galkin.pdf" target="_blank" rel="noopener noreferrer">draft</a>
+  <a class="btn corr" href="./Papers/Publications/preprints/Proof_2025_NuclPhys2560178Galkin.pdf" target="_blank" rel="noopener noreferrer">corr</a>
   -->
 </p>
 
@@ -375,161 +299,161 @@
   A combined approach to study the composition of 1–1000 PeV cosmic rays by EAS direct and reflected Cherenkov light detection
   / Timur A. Dhzatdoev, Elena A. Bonvech, Olga V. Cherkesova, Dmitriy V. Chernov, Elena L. Entina, Vladimir I. Galkin, Vladimir A. Ivanov, Timofey A. Kolodkin, Natalia O. Ovcharenko, Dmitriy A. Podgrudkov, Tatiana M. Roganova and Maxim D. Ziva
   // Proc 39th International Cosmic Ray Conference (ICRC2025) // PoS. 2025. Vol. 501, no. ICRC2025. P. 246. 
-  <br class="inline">
+  <br>
   <!-- 
   <Заключение 5700 от 09.09.2025>
-  <a href="./Papers/Publications/preprints/Preprint_2025_ICRC_SPHERE3.pdf" target="_blank" rel="noopener noreferrer"><button>draft</button></a>
+  <a class="btn draft" href="./Papers/Publications/preprints/Preprint_2025_ICRC_SPHERE3.pdf" target="_blank" rel="noopener noreferrer">draft</a>
     -->
-  <a href="./Papers/Publications/2025_ICRC2025_246.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="https://doi.org/10.22323/1.501.0246" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.22323/1.501.0246</button></a> 
-  <a href="https://pos.sissa.it/501/246/" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
+  <a class="btn pdf" href="./Papers/Publications/2025_ICRC2025_246.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.22323/1.501.0246" target="_blank" rel="noopener noreferrer">DOI: 10.22323/1.501.0246</a> 
+  <a class="btn online" href="https://pos.sissa.it/501/246/" target="_blank" rel="noopener noreferrer">online</a>
 </p>
 
 <p class="article">Mastering 3D-detection of Extensive Air Showers in Cherenkov Light
   / Bonvech Elena A., Cherkesova Olga V., Chernov Dmitriy V., Entina Elena L., Galkin Vladimir I., Ivanov Vladimir A., Kolodkin Timofey A., Ovcharenko Natalia O., Podgrudkov Dmitriy A., Roganova Tatiana M., Ziva Maxim D
   // The Journal of Supercomputing Frontiers and Innovations, 2025, 12(2), 30–42.
-  <br class="inline">
+  <br>
   <!--
     <Заключение 5833 от 21.09.2025> 
     <Заключение 5387 от 03.06.2025>
-    <a href="./Papers/Publications/preprints/Preprint_Mastering_3D_detection_of_Extensive_Air_Showers.pdf" target="_blank" rel="noopener noreferrer"><button>draft</button></a>
+    <a class="btn draft" href="./Papers/Publications/preprints/Preprint_Mastering_3D_detection_of_Extensive_Air_Showers.pdf" target="_blank" rel="noopener noreferrer">draft</a>
     -->
-  <a href="./Papers/Publications/2025_superfri-2-30-42_Bonvech.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="https://doi.org/10.14529/jsfi250203" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.14529/jsfi250203</button></a> 
-  <a href="https://arxiv.org/abs/2505.06723" target="_blank" rel="noopener noreferrer"><button class="arXiv">arXiv.2505.06723</button></a>
-  <a href="https://superfri.org/index.php/superfri/article/view/622" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
+  <a class="btn pdf" href="./Papers/Publications/2025_superfri-2-30-42_Bonvech.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.14529/jsfi250203" target="_blank" rel="noopener noreferrer">DOI: 10.14529/jsfi250203</a> 
+  <a class="btn arXiv" href="https://arxiv.org/abs/2505.06723" target="_blank" rel="noopener noreferrer">arXiv.2505.06723</a>
+  <a class="btn online" href="https://superfri.org/index.php/superfri/article/view/622" target="_blank" rel="noopener noreferrer">online</a>
 </p>
 
 <p class="article">SPHERE-3 Project For Primary Cosmic Rays Mass Composition Studies at 1-1000 PeV. 2024 Status 
   / D. V. Chernov, T. A. Kolodkin, V. A. Ivanov, C. G. Azra, E. A. Bonvech, O. V. Cherkesova, V. I. Galkin, E. L. Entina, N. O. Ovcharenko, D. A. Podgrudkov, T. M. Roganova, M. D. Ziva 
   // <em>Bulletin of the Russian Academy of Sciences: Physics, 2025, Vol. 89, No. 6, pp. 1002–1006.</em>
-  <br class="inline">
-  <a href="./Papers/Publications/2025_BRAS_Chernov_Status_1002.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.1134/S1062873825711560" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.1134/S1062873825711560</button></a> 
-  <a href="https://elibrary.ru/item.asp?id=82621081" target="_blank" rel="noopener noreferrer"><button class="edn">EDN: OHAJLB</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2025_BRAS_Chernov_Status_1002.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.1134/S1062873825711560" target="_blank" rel="noopener noreferrer">DOI: 10.1134/S1062873825711560</a> 
+  <a class="btn edn" href="https://elibrary.ru/item.asp?id=82621081" target="_blank" rel="noopener noreferrer">EDN: OHAJLB</a>
 </p>
 
 <p class="article">
   ОЦЕНКА ПЕРВИЧНЫХ ПАРАМЕТРОВ ШИРОКИХ АТМОСФЕРНЫХ ЛИВНЕЙ ПО УГЛОВОМУ РАСПРЕДЕЛЕНИЮ ЧЕРЕНКОВСКОГО СВЕТА В ЭКСПЕРИМЕНТЕ СФЕРА-3
   / Е. А. Бонвеч, Н. О. Овчаренко, О. В. Черкесова, Е. Л. Энтина, В. И. Галкин, Д. В. Чернов, В. А. Иванов, Т. А. Колодкин, Д. А. Подгрудков, Т. М. Роганова, М. Д. Зива
   // Известия Российской академии наук. Серия физическая, 2025, том 89, № 6, с. 994–998
-  <br class="inline">
-  <a href="./Papers/Publications/2025_IFI_89-6-994-998_Bonvech.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="https://doi.org/10.31857/S0367676525060317" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.31857/S0367676525060317</button></a>
-  <a href="https://www.elibrary.ru/item.asp?id=82966331" target="_blank" rel="noopener noreferrer"><button class="edn">EDN: EOMRWU</button></a>
-  <a href="https://journals.rcsi.science/0367-6765/article/view/321459" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
-  <br class="inline">
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2025_IFI_89-6-994-998_Bonvech.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.31857/S0367676525060317" target="_blank" rel="noopener noreferrer">DOI: 10.31857/S0367676525060317</a>
+  <a class="btn edn" href="https://www.elibrary.ru/item.asp?id=82966331" target="_blank" rel="noopener noreferrer">EDN: EOMRWU</a>
+  <a class="btn online" href="https://journals.rcsi.science/0367-6765/article/view/321459" target="_blank" rel="noopener noreferrer">online</a>
+  <br>
   Перевод:
-  <br class="inline">
+  <br>
   Estimation of Extensive Air Shower Primary Parameters Using Cherenkov Light Angular Distribution in the SPHERE-3 Experiment 
   / E. A. Bonvech, N. O. Ovcharenko, O. V. Cherkesova, E. L. Entina, V. I. Galkin, C. G. Azra, D. V. Chernov, V. A. Ivanov, T. A. Kolodkin, D. A. Podgrudkov, T. M. Roganova, M. D. Ziva 
   // <em>Bulletin of the Russian Academy of Sciences: Physics, 2025, Vol. 89, No. 6, pp. 1007–1010.</em>
-  <br class="inline">
-  <a href="./Papers/Publications/2025_BRAS_Bonvech_1007.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.1134/S1062873825711572" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.1134/S1062873825711572</button></a>
-  <a href="https://rdcu.be/ewnVd" target="_blank" rel="noopener noreferrer"><button class="sharedit">SharedIt pdf</button></a> 
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2025_BRAS_Bonvech_1007.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.1134/S1062873825711572" target="_blank" rel="noopener noreferrer">DOI: 10.1134/S1062873825711572</a>
+  <a class="btn sharedit" href="https://rdcu.be/ewnVd" target="_blank" rel="noopener noreferrer">SharedIt pdf</a> 
 </p>
 
 <p class="article">Восстановление направления прихода ШАЛ по отраженному от снега черенковскому свету
   / Азра К.Ж., Бонвеч Е.А.
   // Ученые записки физического факультета Московского Университета. 2025. № 1. 2510201
-  <br class="inline">
-  <a href="./Papers/Publications/2025_UZ_2510201_Azra.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://uzmu.phys.msu.ru/abstract/2025/1/2510201/" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2025_UZ_2510201_Azra.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn online" href="http://uzmu.phys.msu.ru/abstract/2025/1/2510201/" target="_blank" rel="noopener noreferrer">online</a>
 </p>
 
   <hr>
   <h2>2024 г.</h2>
 
-<div class="article">Approaches to Optimisation of Experimental Design for Cosmic Ray Mass Composition Studies in the 1-1000 PeV Energy Range 
+<p class="article">Approaches to Optimisation of Experimental Design for Cosmic Ray Mass Composition Studies in the 1-1000 PeV Energy Range 
   / Chernov D.V., Azra C.G., Bonvech E.A., Cherkesova O.V., Entina E.L., Galkin V.I., Ivanov V.A., Kolodkin T.A., Ovcharenko N.O., Podgrudkov D.A., Roganova T.M., Ziva M.D. 
   // Physics of Atomic Nuclei, том 87 (Suppl 2), S319–S338 (2024).
-  <br class="inline">
-  <a href="./Papers/Publications/2024_PHAN_Chernov_S1063778824700959.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.1134/s1063778824700959" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.1134/s1063778824700959</button></a>
-  <a href="https://rdcu.be/enqW6" target="_blank" rel="noopener noreferrer"><button class="sharedit">SharedIt pdf</button></a>
-</div>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2024_PHAN_Chernov_S1063778824700959.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.1134/s1063778824700959" target="_blank" rel="noopener noreferrer">DOI: 10.1134/s1063778824700959</a>
+  <a class="btn sharedit" href="https://rdcu.be/enqW6" target="_blank" rel="noopener noreferrer">SharedIt pdf</a>
+</p>
 
 <p class="article">SPHERE-3: tackling the problem of primary cosmic ray mass composition with a new approach 
   / Galkin V.I., Azra C.G., Bonvech E.A., Chernov D.V., Entina E.L., Ivanov V.A., Latypova V.S., Podgrudkov D.A., Roganova T.M., Ziva M.A. 
   // Moscow University Physics Bulletin, 2024, Vol. 79, Suppl. 1, pp. S384–S391.
-  <br class="inline">
-  <a href="./Papers/Publications/2024_MUPB_Galkin_S002713492470111X.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.3103/S002713492470111X" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.3103/S002713492470111X</button></a>
-  <a href="https://arxiv.org/abs/2410.13022" target="_blank" rel="noopener noreferrer"><button class="arXiv">arXiv.2410.13022</button></a>
-  <a href="https://rdcu.be/enqP0" target="_blank" rel="noopener noreferrer"><button class="sharedit">SharedIt pdf</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2024_MUPB_Galkin_S002713492470111X.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.3103/S002713492470111X" target="_blank" rel="noopener noreferrer">DOI: 10.3103/S002713492470111X</a>
+  <a class="btn arXiv" href="https://arxiv.org/abs/2410.13022" target="_blank" rel="noopener noreferrer">arXiv.2410.13022</a>
+  <a class="btn sharedit" href="https://rdcu.be/enqP0" target="_blank" rel="noopener noreferrer">SharedIt pdf</a>
 </p>
 
 <p class="article">Application of convolutional neural networks for extensive air shower separation in the SPHERE-3 experiment 
   / E.L. Entina, D.A. Podgrudkov, C.G. Azra, E.A. Bonvech, O.V. Cherkesova, D.V. Chernov, V.I. Galkin, V.A. Ivanov, T.A. Kolodkin, N.O. Ovcharenko, T.M. Roganova, and M.D. Ziva 
   // Moscow University Physics Bulletin, 2024, Vol. 79, Suppl. 2, pp. S676–S683.
-  <br class="inline">
-  <a href="./Papers/Publications/2024_MUPB_Entina_S0027134924702126.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="https://link.springer.com/article/10.3103/S0027134924702126" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.3103/S0027134924702126</button></a>
-  <a href="https://arxiv.org/abs/2410.01781" target="_blank" rel="noopener noreferrer"><button class="arXiv">arXiv.2410.01781</button></a>
-  <a href="https://rdcu.be/enqSN" target="_blank" rel="noopener noreferrer"><button class="sharedit">SharedIt pdf</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2024_MUPB_Entina_S0027134924702126.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://link.springer.com/article/10.3103/S0027134924702126" target="_blank" rel="noopener noreferrer">DOI: 10.3103/S0027134924702126</a>
+  <a class="btn arXiv" href="https://arxiv.org/abs/2410.01781" target="_blank" rel="noopener noreferrer">arXiv.2410.01781</a>
+  <a class="btn sharedit" href="https://rdcu.be/enqSN" target="_blank" rel="noopener noreferrer">SharedIt pdf</a>
 </p>
 
 <p class="article">Software Suite for Modeling Cherenkov Images of Extensive Air Showers in the SPHERE-3 Detector 
   / Ivanov V.A., Galkin V.I., Bonvech E.A., Roganova T.M., Chernov D.V., Podgrudkov D.A., Ziva M.D., Latypova V.S., Azra C.G., Entina E.L. 
   // По материалам доклада Иванова В.А. на конференции 2023 в Якутске
-  <br class="inline">
-  <a href="./Papers/Publications/2024_Yakutsk_2410.14921v1_Ivanov_preprint.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="https://arxiv.org/abs/2410.14921" target="_blank" rel="noopener noreferrer"><button class="arXiv">arXiv.2410.14921</button></a>
-  <br class="inline">
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2024_Yakutsk_2410.14921v1_Ivanov_preprint.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn arXiv" href="https://arxiv.org/abs/2410.14921" target="_blank" rel="noopener noreferrer">arXiv.2410.14921</a>
+  <br>
 </p>
 
 <p class="article">Investigation of the capability of restoring information on the primary particle from Cherenkov light generated by extensive air showers using the Lomonosov-2 supercomputer 
   / Elena Bonvech, Dmitriy Chernov, Dmitriy Podgrudkov, Vladimir Galkin, Tatiana Roganova, Elena Entina, Clemence Azra, Olga Cherkesova, Vladimir Ivanov, Timofey Kolodkin, Natalia Ovcharenko, Maxim Ziva 
   // The Journal of Supercomputing Frontiers and Innovations, Vol. 11 No. 3 (2024)
-  <br class="inline">
-  <a href="./Papers/Publications/2024_superfri-3-45-63_Bonvech.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.14529/jsfi240303" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.14529/jsfi240303</button></a>
-  <a href="https://superfri.org/index.php/superfri/article/view/573" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2024_superfri-3-45-63_Bonvech.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.14529/jsfi240303" target="_blank" rel="noopener noreferrer">DOI: 10.14529/jsfi240303</a>
+  <a class="btn online" href="https://superfri.org/index.php/superfri/article/view/573" target="_blank" rel="noopener noreferrer">online</a>
 </p>
 
 <p class="article">Поиск критерия оценки массы первичных космических ядер по прямому черенковскому свету ШАЛ для телескопа СФЕРА-3 
   / О. В. Черкесова, В. И. Галкин 
   // Учен. зап. физ. фак-та Моск. ун-та. 2024. № 4. 2441606
-  <br class="inline">
-  <a href="./Papers/Publications/2024_UZ_2441606_Cherkesova.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://uzmu.phys.msu.ru/abstract/2024/4/2441606/" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2024_UZ_2441606_Cherkesova.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn online" href="http://uzmu.phys.msu.ru/abstract/2024/4/2441606/" target="_blank" rel="noopener noreferrer">online</a>
 </p>
 
 <p class="article">Анализ хода луча отражённого от снега черенковского света широкого атмосферного ливня в телескопе СФЕРА-3. 
   / Т. А. Колодкин, В. И. Галкин 
   // Учен. зап. физ. фак-та Моск. ун-та. 2024. № 4. 2441607
-  <br class="inline">
-  <a href="./Papers/Publications/2024_UZ_2441607_Kolodkin.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://uzmu.phys.msu.ru/abstract/2024/4/2441607/" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2024_UZ_2441607_Kolodkin.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn online" href="http://uzmu.phys.msu.ru/abstract/2024/4/2441607/" target="_blank" rel="noopener noreferrer">online</a>
 </p>
 
 <p class="article">Анализ угловых распределений прямого черенковского света детектором установки СФЕРА-3 
   / Н. О. Овчаренко, В. И. Галкин 
   // Учен. зап. физ. фак-та Моск. ун-та. 2024. № 3. 2431604.
-  <br class="inline">
-  <a href="./Papers/Publications/2024_UZ_2431604_Ovcharenko.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://uzmu.phys.msu.ru/abstract/2024/3/2431604/" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2024_UZ_2431604_Ovcharenko.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn online" href="http://uzmu.phys.msu.ru/abstract/2024/3/2431604/" target="_blank" rel="noopener noreferrer">online</a>
 </p>
 
 <p class="article">ПРОЕКТ СФЕРА: РАЗВИТИЕ МЕТОДА ОТРАЖЕННОГО ЧЕРЕНКОВСКОГО СВЕТА
   / Е. А. Бонвеч, Д. В. Чернов, В. С. Латыпова, К. Ж. Азра, В. И. Галкин, В. А. Иванов, Д. А. Подгрудков, Т. М. Роганова
   // Известия Российской академии наук. Серия физическая, 2024, том 88, № 3, с. 512–518
-  <br class="inline">
-  <a href="./Papers/Publications/2024_IFI_Bonvech_.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="https://doi.org/10.31857/S0367676524030256" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.31857/S0367676524030256</button></a>
-  <a href="https://www.elibrary.ru/item.asp?id=73159952" target="_blank" rel="noopener noreferrer"><button class="edn">EDN: QKLIEH</button></a>
-  <br class="inline"> 
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2024_IFI_Bonvech_.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.31857/S0367676524030256" target="_blank" rel="noopener noreferrer">DOI: 10.31857/S0367676524030256</a>
+  <a class="btn edn" href="https://www.elibrary.ru/item.asp?id=73159952" target="_blank" rel="noopener noreferrer">EDN: QKLIEH</a>
+  <br> 
   Перевод:
-  <br class="inline">
+  <br>
   The SPHERE project: Developing a technique for reflected Cherenkov light 
   / E. A. Bonvech, D. V. Chernov, V. S. Latypova et al. 
   // <em>Bulletin of the Russian Academy of Sciences: Physics</em>. — 2024. — Vol. 88, no. 3. — P. 435–440.
-  <br class="inline">
-  <a href="./Papers/Publications/2024_BRAS_Bonvech_2370567.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.1134/S1062873823705676" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.1134/S1062873823705676</button></a>
-  <a href="https://rdcu.be/enqUi" target="_blank" rel="noopener noreferrer"><button class="sharedit">SharedIt pdf</button></a>
-  <br class="inline">
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2024_BRAS_Bonvech_2370567.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.1134/S1062873823705676" target="_blank" rel="noopener noreferrer">DOI: 10.1134/S1062873823705676</a>
+  <a class="btn sharedit" href="https://rdcu.be/enqUi" target="_blank" rel="noopener noreferrer">SharedIt pdf</a>
+  <br>
 </p>
 
   <hr>
@@ -538,59 +462,59 @@
 <p class="article">Method for Separating Extensive Air Showers by Primary Mass Using Machine Learning for a Sphere-Type Cherenkov Telescope. 
   / Latypova, V.S., Nemchenko, V.A., Azra, C.G. <em>et al.</em> 
   // <em>Moscow Univ. Phys.</em> <strong>78</strong> (Suppl 1), S25–S31 (2023). 
-  <br class="inline">
-  <a href="./Papers/Publications/2023_MUPB_Latypova_S0027134923070196.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="https://doi.org/10.3103/S0027134923070196" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.3103/S0027134923070196</button></a>
-  <a href="https://rdcu.be/enq2C" target="_blank" rel="noopener noreferrer"><button class="sharedit">SharedIt pdf</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2023_MUPB_Latypova_S0027134923070196.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.3103/S0027134923070196" target="_blank" rel="noopener noreferrer">DOI: 10.3103/S0027134923070196</a>
+  <a class="btn sharedit" href="https://rdcu.be/enq2C" target="_blank" rel="noopener noreferrer">SharedIt pdf</a>
 </p>
 
 <p class="article">Design of the Simulation Scheme for SPHERE-3 Telescope for the 10^15 - 10^18 eV Primary Cosmic Ray Studies Using Direct and Reﬂected Cherenkov Light from the Extensive Air Showers 
   / Bonvech E.A., Azra C.J., Chernov D.V., Galkin V.I., Entina E.L., Ivanov V.A., Latypova V.S., Podgrudkov D.A., Roganova T.M., Ziva M.D. 
   // Physics of Atomic Nuclei, том 86, № 6, с. 1048-1055, 2023.
-  <br class="inline">
-  <a href="./Papers/Publications/2023_PHAN_Bonvech_ISCRA_1048.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.1134/S1063778824010149" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.1134/S1063778824010149</button></a>
-  <a href="https://rdcu.be/enq2Y" target="_blank" rel="noopener noreferrer"><button class="sharedit">SharedIt pdf</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2023_PHAN_Bonvech_ISCRA_1048.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.1134/S1063778824010149" target="_blank" rel="noopener noreferrer">DOI: 10.1134/S1063778824010149</a>
+  <a class="btn sharedit" href="https://rdcu.be/enq2Y" target="_blank" rel="noopener noreferrer">SharedIt pdf</a>
 </p>
 
 <p class="article">Множественная генерация образов в оптической модели детектора СФЕРА-3 
   / Иванов В.А., Галкин В.И. 
   // Ученые записки физического факультета Московского Университета. 2023. № 6. 2360802.
-  <br class="inline">
-  <a href="./Papers/Publications/2023_UZ_2360802_Ivanov.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://uzmu.phys.msu.ru/abstract/2023/6/2360802/" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2023_UZ_2360802_Ivanov.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn online" href="http://uzmu.phys.msu.ru/abstract/2023/6/2360802/" target="_blank" rel="noopener noreferrer">online</a>
 </p>
 
 <p class="article">Метод восстановления массового состава космических лучей высоких энергий (1-100 ПэВ) для детекторов типа СФЕРА 
   / В. С. Латыпова, В. И. Галкин 
   // Ученые записки физического факультета Московского Университета. 2023. № 4. 2341604
-  <br class="inline">
-  <a href="./Papers/Publications/2023_UZ_2341604_Latypova.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://uzmu.phys.msu.ru/abstract/2023/4/2341604/" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2023_UZ_2341604_Latypova.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn online" href="http://uzmu.phys.msu.ru/abstract/2023/4/2341604/" target="_blank" rel="noopener noreferrer">online</a>
 </p>
 
 <p class="article">Алгоритм восстановления направления прихода ШАЛ для телескопа СФЕРА 
   / Азра К.Ж., Галкин В.И. 
   // Ученые записки физического факультета Московского Университета. 2023. № 4. 2341606 
-  <br class="inline">
-  <a href="./Papers/Publications/2023_UZ_2341606_Azra.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://uzmu.phys.msu.ru/abstract/2023/4/2341606/" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2023_UZ_2341606_Azra.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn online" href="http://uzmu.phys.msu.ru/abstract/2023/4/2341606/" target="_blank" rel="noopener noreferrer">online</a>
 </p>
 
 <p class="article">Approximation of the lateral distribution function of the Cherenkov light from extensive air showers in the primary energy region 1-100 PeV 
   / Latypova Vasilisa, Azra Clemence, Bonvech Elena, Chernov Dmitry, Galkin Vladimir, Ivanov Vladimir, Podgrudkov Dmitry, Roganova Tatiana M. 
   // Proceedings of Science,  том 423, № ECRS, с. 1-8, 2023 
-  <br class="inline">
-  <a href="./Papers/Publications/2023_POS_ECRS_Latypova_LDF_069.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.22323/1.423.0069" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.22323/1.423.0069</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2023_POS_ECRS_Latypova_LDF_069.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.22323/1.423.0069" target="_blank" rel="noopener noreferrer">DOI: 10.22323/1.423.0069</a>
 </p>
 
 <p class="article">EAS observation conditions monitoring in the SPHERE-2 balloon experiment 
   / Bonvech Elena, Chernov Dmitry, Finger Miroslav, Finger Michael, Galkin Vladimir, Podgrudkov Dmitry, Roganova Tatiana M., Vaiman Igor 
   // Proceedings of Science, том 423, № ECRS, с. 1-8, 2023
-  <br class="inline">
-  <a href="./Papers/Publications/2023_POS_ECRS_Bonvech_Telemetry_072.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.22323/1.423.0072" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.22323/1.423.0072</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2023_POS_ECRS_Bonvech_Telemetry_072.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.22323/1.423.0072" target="_blank" rel="noopener noreferrer">DOI: 10.22323/1.423.0072</a>
 </p>
 
   <hr>
@@ -599,58 +523,58 @@
 <p class="article">EAS Observation Conditions in the SPHERE-2 Balloon Experiment 
   / Bonvech Elena, Chernov Dmitry, Finger Miroslav, Finger Michael, Galkin Vladimir, Podgrudkov Dmitry, Roganova Tatiana, Vaiman Igor 
   // Universe, том 8, № 1, с. 46-66, 2022
-  <br class="inline">
-  <a href="./Papers/Publications/2022_universe-08-00046-v3.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.3390/universe8010046" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.3390/universe8010046</button></a>
-  <a href="https://arxiv.org/abs/2109.14537" target="_blank" rel="noopener noreferrer"><button class="arXiv">arXiv.2109.14537</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2022_universe-08-00046-v3.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.3390/universe8010046" target="_blank" rel="noopener noreferrer">DOI: 10.3390/universe8010046</a>
+  <a class="btn arXiv" href="https://arxiv.org/abs/2109.14537" target="_blank" rel="noopener noreferrer">arXiv.2109.14537</a>
 </p>
 
 <p class="article">
   ПРОЕКТ СФЕРА-3 ДЛЯ ИЗУЧЕНИЯ СОСТАВА ПЕРВИЧНЫХ КОСМИЧЕСКИХ ЛУЧЕЙ В ОБЛАСТИ 1–1000 ПэВ 
   / Чернов Д.В., Азра Клеманс, Бонвеч Е.А., Галкин В.И., Иванов Владимир Александрович, Латыпова В.С., Подгрудков Д.А., Роганова Т.М. 
   // Ядерная физика, 2022, том 85, № 6, с. 435-447.
-  <br class="inline">
-  <a href="./Papers/Publications/2022_YADF_Chernov_435.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.31857/S0044002722060058" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.31857/S0044002722060058</button></a>
-  <a href="https://elibrary.ru/item.asp?id=49515037" target="_blank" rel="noopener noreferrer"><button class="edn">EDN: KNETSM</button></a>
-  <a href="https://sciencejournals.ru/view-article/?j=yadfiz&amp;y=2022&amp;v=85&amp;n=6&amp;a=YadFiz2206005Chernov" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
-  <br class="inline">
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2022_YADF_Chernov_435.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.31857/S0044002722060058" target="_blank" rel="noopener noreferrer">DOI: 10.31857/S0044002722060058</a>
+  <a class="btn edn" href="https://elibrary.ru/item.asp?id=49515037" target="_blank" rel="noopener noreferrer">EDN: KNETSM</a>
+  <a class="btn online" href="https://sciencejournals.ru/view-article/?j=yadfiz&amp;y=2022&amp;v=85&amp;n=6&amp;a=YadFiz2206005Chernov" target="_blank" rel="noopener noreferrer">online</a>
+  <br>
   Перевод:
-  <br class="inline">
+  <br>
   SPHERE-3 Project for Studying the Composition of Primary Cosmic Rays in the Energy Range Between 1 and 1000 
   / Chernov D.V., Azra C., Bonvech E.A., Galkin V.I., Иванов Владимир Александрович, Latypova V.S., Podgrudkov D.A., Roganova T.M. 
   // Physics of Atomic Nuclei, том 85, № 6, с. 641-652, 2022.
-  <br class="inline">
-  <a href="./Papers/Publications/2022_PHAN_Chernov_S1063778822060059.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.1134/S1063778822060059" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.1134/S1063778822060059</button></a>
-  <a href="https://rdcu.be/enq32" target="_blank" rel="noopener noreferrer"><button class="sharedit">SharedIt pdf</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2022_PHAN_Chernov_S1063778822060059.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.1134/S1063778822060059" target="_blank" rel="noopener noreferrer">DOI: 10.1134/S1063778822060059</a>
+  <a class="btn sharedit" href="https://rdcu.be/enq32" target="_blank" rel="noopener noreferrer">SharedIt pdf</a>
 </p>
 
 <p class="article">
   Status of the SPHERE project for high energy cosmic ray studies by registering reflected Cherenkov light with a drone-borne detector 
   / Chernov D., Bonvech E., Finger M., Finger M., Galkin V., Ivanov V., Latypova V., Podgrudkov D., Roganova T., Vaiman I. 
   // Journal of Physics: Conference Series, том 2374, № 1, с. 012044, 2022
-  <br class="inline">
-  <a href="./Papers/Publications/2022_JPConfSer_TIPP_Chernov_SPHERE.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.1088/1742-6596/2374/1/012044" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.1088/1742-6596/2374/1/012044</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2022_JPConfSer_TIPP_Chernov_SPHERE.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.1088/1742-6596/2374/1/012044" target="_blank" rel="noopener noreferrer">DOI: 10.1088/1742-6596/2374/1/012044</a>
 </p>
 
 <p class="article">
   Вычисление и аппроксимация оптических искажений телескопа СФЕРА-3 
   / К. Ж. Азра, В. И. Галкин 
   // Учен. зап. физ. фак-та Моск. ун-та. 2022. № 4. 2241602
-  <br class="inline">
-  <a href="./Papers/Publications/2022_UZ_Azra_2241602.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://uzmu.phys.msu.ru/abstract/2022/4/2241602/" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2022_UZ_Azra_2241602.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn online" href="http://uzmu.phys.msu.ru/abstract/2022/4/2241602/" target="_blank" rel="noopener noreferrer">online</a>
 </p>
 
 <p class="article">
   Аппроксимация функции пространственного распределения черенковского света широких атмосферных ливней в диапазоне первичных энергий 1-100 ПэВ 
   / В. С. Латыпова, В. И. Галкин 
   // Учен. зап. физ. фак-та Моск. ун-та. 2022. № 4. 2241603
-  <br class="inline">
-  <a href="./Papers/Publications/2022_UZ_Latypova_2241603.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://uzmu.phys.msu.ru/abstract/2022/4/2241603/" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2022_UZ_Latypova_2241603.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn online" href="http://uzmu.phys.msu.ru/abstract/2022/4/2241603/" target="_blank" rel="noopener noreferrer">online</a>
 </p>
 
   <hr>
@@ -659,9 +583,9 @@
 <p class="article">A drone-borne installation for studying the composition of cosmic rays in the range of 1-1000 PeV by registering the reflected Cherenkov light of EAS 
   / Vaiman Igor, Chernov Dmitry, Podgrudkov Dmitry, Bonvech Elena, Galkin Vladimir, Roganova Tatiana M., Ivanov Vladimir, Latypova Vasilisa, Finger Miroslav, Finger Michael 
   // Proceedings of Science, 2021, том 395, 202. 
-  <br class="inline">
-  <a href="./Papers/Publications/2021_POS_ICRC_Vaiman_202.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.22323/1.395.0202" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.22323/1.395.0202</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2021_POS_ICRC_Vaiman_202.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.22323/1.395.0202" target="_blank" rel="noopener noreferrer">DOI: 10.22323/1.395.0202</a>
 </p>
 
   <hr>
@@ -670,28 +594,28 @@
 <p class="article">Критерий оценки массы первичных частиц наклонных ливней эксперимента СФЕРА-2 
   / В. И. Галкин, Е. А. Кобякова, В. С. Латыпова 
   // Учен. зап. физ. фак-та Моск. ун-та. 2020. № 3. 2030202.
-  <br class="inline">
-  <a href="./Papers/Publications/2020_UZ_Galkin_2030202.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://uzmu.phys.msu.ru/abstract/2020/3/2030202/" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2020_UZ_Galkin_2030202.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn online" href="http://uzmu.phys.msu.ru/abstract/2020/3/2030202/" target="_blank" rel="noopener noreferrer">online</a>
 </p>
 
 <p class="article">The SPHERE-2 detector for observation of extensive air showers in 1 PeV – 1 EeV energy range 
   / Antonov R.A., Bonvech E.A., Chernov D.V., Dzhatdoev T.A., Finger M., Finger M., Podgrudkov D.A., Roganova T.M., Shirokov A.V., Vaiman I.A. 
   // <em>Astroparticle Physics</em>, том 121, № 102460, с. 1-10.
-  <br class="inline">
-  <a href="./Papers/Publications/2020_AstroparticlePhysics_Chernov_SPHERE-2_detector.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.1016/j.astropartphys.2020.102460" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.1016/j.astropartphys.2020.102460</button></a>
-  <a href="https://arxiv.org/abs/1912.11435" target="_blank" rel="noopener noreferrer"><button class="arXiv">arXiv.1912.11435</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2020_AstroparticlePhysics_Chernov_SPHERE-2_detector.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.1016/j.astropartphys.2020.102460" target="_blank" rel="noopener noreferrer">DOI: 10.1016/j.astropartphys.2020.102460</a>
+  <a class="btn arXiv" href="https://arxiv.org/abs/1912.11435" target="_blank" rel="noopener noreferrer">arXiv.1912.11435</a>
 </p>
 
 <p class="article">
   Investigation of the energy spectrum and chemical composition of primary cosmic rays in 1–100 PeV energy range with a UAV-borne detector
   / D. Chernov, E. Bonvech, M. Finger Jr., M. Finger, V. Galkin, V. Ivanov, D. Podgrudkov, T. Roganova, I. Vaiman
   // Journal of Instrumentation. — 2020. — Vol. 15, no. 09. — P. C09061.
-  <br class="inline">
-  <a href="./Papers/Publications/2020_JInst._15_C09061_Chernov.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.1088/1748-0221/15/09/C09061" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.1088/1748-0221/15/09/C09061</button></a> 
-  <a href="https://arxiv.org/abs/2005.07993" target="_blank" rel="noopener noreferrer"><button class="arXiv">arXiv.2005.07993</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2020_JInst._15_C09061_Chernov.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.1088/1748-0221/15/09/C09061" target="_blank" rel="noopener noreferrer">DOI: 10.1088/1748-0221/15/09/C09061</a> 
+  <a class="btn arXiv" href="https://arxiv.org/abs/2005.07993" target="_blank" rel="noopener noreferrer">arXiv.2005.07993</a>
 </p>
 
   <hr>
@@ -701,39 +625,39 @@
   Пространственная и временная структура сигнала отраженного черенковского света по данным телескопа СФЕРА-2
   / Бонвеч Е.А., Галкин В.И., Джатдоев Т.А., Подгрудков Д.А., Роганова Т.М., Чернов Д.В.
   // Известия Российской академии наук. Серия физическая, 2019, том 83, № 8, с. 1096-1098
-  <br class="inline">
-  <a href="./Papers/Publications/2019_IFI_Bonvech_1096.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.1134/S0367676519080088" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.1134/S0367676519080088</button></a> 
-  <a href="https://www.elibrary.ru/item.asp?id=39180454" target="_blank" rel="noopener noreferrer"><button class="edn">EDN: XCEKTT</button></a>
-  <br class="inline">
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2019_IFI_Bonvech_1096.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.1134/S0367676519080088" target="_blank" rel="noopener noreferrer">DOI: 10.1134/S0367676519080088</a> 
+  <a class="btn edn" href="https://www.elibrary.ru/item.asp?id=39180454" target="_blank" rel="noopener noreferrer">EDN: XCEKTT</a>
+  <br>
   Перевод:
-  <br class="inline">
+  <br>
   Spatiotemporal Structure of a Reflected Cherenkov Light Signal as Seen by the Sphere-2 Telescope
   / Bonvech E.A., Galkin V.I., Dzhatdoev T.A., Podgrudkov D.A., Roganova T.M., Chernov D.V.
   // Bulletin of the Russian Academy of Sciences: Physics. — 2019. — Vol. 83, no. 8. — P. 995–997.
-  <br class="inline">
-  <a href="./Papers/Publications/2019_BRAS_Bonvech_995.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.3103/S1062873819080082" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.3103/S1062873819080082</button></a> 
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2019_BRAS_Bonvech_995.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.3103/S1062873819080082" target="_blank" rel="noopener noreferrer">DOI: 10.3103/S1062873819080082</a> 
 </p>
 
 <p class="article">
   Spatial and temporal structure of EAS reflected Cherenkov light signal
   / Antonov R.A., Bonvech E.A., Chernov D.V., Dzhatdoev T.A., Galkin V.I., Podgrudkov D.A., Roganova T.M.
   // Astroparticle Physics. — 2019. — Vol. 108. — P. 24–39. 
-  <br class="inline">
-  <a href="./Papers/Publications/2019_AstroparticlePhysics_SPHERE_Simulations.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.1016/j.astropartphys.2019.01.002" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.1016/j.astropartphys.2019.01.002</button></a> 
-  <a href="https://arxiv.org/abs/1901.00452" target="_blank" rel="noopener noreferrer"><button class="arXiv">arXiv.1901.00452</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2019_AstroparticlePhysics_SPHERE_Simulations.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.1016/j.astropartphys.2019.01.002" target="_blank" rel="noopener noreferrer">DOI: 10.1016/j.astropartphys.2019.01.002</a> 
+  <a class="btn arXiv" href="https://arxiv.org/abs/1901.00452" target="_blank" rel="noopener noreferrer">arXiv.1901.00452</a>
 </p>
 
 <p class="article">
   Method of EAS`s Cherenkov and fluorescent light separation using silicon photomultipliers
   / Elena Bonvech, Timur Dzhatdoev, Chernov D.V., Miroslav Finger, Michael Finger, Vladimir Galkin, Gali Garipov, Vladimir Kozhin, Dmitry Podgrudkov, Alexander Skurikhin
   // Journal of Physics: Conference Series. — 2019. — Vol. 1181. — P. 012025.
-  <br class="inline">
-  <a href="./Papers/Publications/2019_JPConfSer_Chernov_1181_012025.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.1088/1742-6596/1181/1/012025" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.1088/1742-6596/1181/1/012025</button></a> 
-  <a href="https://arxiv.org/abs/1811.08851" target="_blank" rel="noopener noreferrer"><button class="arXiv">arXiv.1811.08851</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2019_JPConfSer_Chernov_1181_012025.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.1088/1742-6596/1181/1/012025" target="_blank" rel="noopener noreferrer">DOI: 10.1088/1742-6596/1181/1/012025</a> 
+  <a class="btn arXiv" href="https://arxiv.org/abs/1811.08851" target="_blank" rel="noopener noreferrer">arXiv.1811.08851</a>
 </p>
 
   <hr>
@@ -743,8 +667,8 @@
   A balloon experiment for the ultrahigh energy cosmic rays composition study in Antarctica during polar night
   / Finger Michael, Finger Miroslav, Antonov Rem, Chernov Dmitry, Dzhatdoev Timur, Bonvech Elena, Dedenko Leonid, Galkin Vladimir, Podgrudkov Dmitry, Roganova Tatiana
   // 42nd COSPAR Scientific Assembly. Held 14-22 July 2018, in Pasadena, California, USA, Abstract id. E1.5-95-18.
-  <br class="inline">
-  <a href="https://ui.adsabs.harvard.edu/abs/2018cosp...42E1075F/abstract" target="_blank" rel="noopener noreferrer"><button class="ads">ADS</button></a> 
+  <br>
+  <a class="btn ads" href="https://ui.adsabs.harvard.edu/abs/2018cosp...42E1075F/abstract" target="_blank" rel="noopener noreferrer">ADS</a> 
 </p>
 
   <hr>
@@ -754,55 +678,55 @@
   Position-sensitive SiPM detector for separation of Cherenkov and fluorescent light of EAS
   /  Chernov D.V., Bonvech E.A., Dzhatdoev T.A., Finger Miroslav, Galkin V.I., Garipov G.K., Kozhin V.A., Podgrudkov D.A., Skurihin A.V.
   // Proceedings of Science. — 2017. — Vol. 301, no. ICRC2017. — P. 444.
-  <br class="inline">
-  <a href="./Papers/Publications/2017_POS_ICRC2017_Chernov_444.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.22323/1.301.0444" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.22323/1.301.0444</button></a> 
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2017_POS_ICRC2017_Chernov_444.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.22323/1.301.0444" target="_blank" rel="noopener noreferrer">DOI: 10.22323/1.301.0444</a> 
 </p>
 
 <p class="article">
   Cosmic ray study by means of reflected EAS Cherenkov light method with the SPHERE-2 detector
   / Podgrudkov D.A., Antonov R.A., Bonvech E.A., Chernov D.V., Finger Mir, Dzhatdoev T.A.
   // Proceedings of Science. — 2017. — Vol. 301, no. ICRC2017. — P. 537.
-  <br class="inline">
-  <a href="./Papers/Publications/2017_POS_ICRC2017_Chernov_537.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.22323/1.301.0537" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.22323/1.301.0537</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2017_POS_ICRC2017_Chernov_537.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.22323/1.301.0537" target="_blank" rel="noopener noreferrer">DOI: 10.22323/1.301.0537</a>
 </p>
 
 <p class="article">
   Detector for the ultrahigh energy cosmic rays composition study in Antarctica
   / Chernov D.V, Antonov R.A., Bonvech E.A., Dedenko L.G., Finger Mir., Podgrudkov D.A., Roganova T.M.
   // Journal of Physics: Conference Series. — 2017. — Vol. 798, no. 1. — P. 1–5. 
-  <br class="inline">
-  <a href="./Papers/Publications/2017_JPConfSer_Chernov_798_012151.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.1088/1742-6596/798/1/012151" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.1088/1742-6596/798/1/012151</button></a> 
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2017_JPConfSer_Chernov_798_012151.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.1088/1742-6596/798/1/012151" target="_blank" rel="noopener noreferrer">DOI: 10.1088/1742-6596/798/1/012151</a> 
 </p>
 
 <p class="article">
   Прототип установки Сфера-Антарктида и возможности применения кремниевых ФЭУ для регистрации черенковского и флуоресцентного света ШАЛ
   / Чернов Д.В., Антонов Р.А., Бонвеч Е.А., Гарипов Г.К., Галкин В.И., Подгрудков Д.А., Роганова Т.М., Фингер М.
   // Известия Российской академии наук. Серия физическая. — 2017. — Т. 81, № 4. — С. 499–503.
-  <br class="inline">
-  <a href="./Papers/Publications/2017_IFI_Chernov_Prototype_Antarct.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.7868/S0367676517040123" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.7868/S0367676517040123</button></a> 
-  <a href="https://www.elibrary.ru/item.asp?id=29357644" target="_blank" rel="noopener noreferrer"><button class="edn">EDN: YSLGRN</button></a>
-  <br class="inline">
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2017_IFI_Chernov_Prototype_Antarct.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.7868/S0367676517040123" target="_blank" rel="noopener noreferrer">DOI: 10.7868/S0367676517040123</a> 
+  <a class="btn edn" href="https://www.elibrary.ru/item.asp?id=29357644" target="_blank" rel="noopener noreferrer">EDN: YSLGRN</a>
+  <br>
   Перевод:
-  <br class="inline">
+  <br>
   The Prototype SPHERE-Antarctica Station and the Possibility of Using Silicon PMTs to Detect the Cherenkov and Fluorescent Light of EASes
   /  Chernov D.V., Antonov R.A., Bonvech E.A., Garipov G.K., Galkin V.I., Podgrudkov D.A., Roganova T.M., Finger Mir
   // Bulletin of the Russian Academy of Sciences: Physics. — 2017. — Vol. 81, no. 4. — P. 464–467. 
-  <br class="inline">
-  <a href="./Papers/Publications/2017_BRAS_Chernov_S1062873817040128.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.3103/S1062873817040128" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.3103/S1062873817040128</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2017_BRAS_Chernov_S1062873817040128.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.3103/S1062873817040128" target="_blank" rel="noopener noreferrer">DOI: 10.3103/S1062873817040128</a>
 </p>
 
 <p class="article">
   Сфера над Антарктидой
   / Д.В. Чернов
   // Химия и жизнь - XXI век (до 1997 г. Химия и жизнь). — 2017. — № 8. — С. 12–15.
-  <br class="inline">
-  <a href="./Papers/Publications/2017_08_p12_15_Химия_и_жизнь.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="https://www.hij.ru/read/issues/2017/august/6867/" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2017_08_p12_15_Химия_и_жизнь.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn online" href="https://www.hij.ru/read/issues/2017/august/6867/" target="_blank" rel="noopener noreferrer">online</a>
 </p>
 
 
@@ -813,37 +737,37 @@
   The LED calibration system of the SPHERE-2 detector
   / Antonov R.A., Bonvech E.A., Chernov D.V., Podgrudkov D.A., Roganova T.M.
   // Astroparticle Physics. — 2016. — Vol. 77. — P. 55–65.
-  <br class="inline">
-  <a href="./Papers/Publications/2016_AstroparticlePhysics_SPHERE_Calibration.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.1016/j.astropartphys.2016.01.004" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.1016/j.astropartphys.2016.01.004</button></a> 
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2016_AstroparticlePhysics_SPHERE_Calibration.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.1016/j.astropartphys.2016.01.004" target="_blank" rel="noopener noreferrer">DOI: 10.1016/j.astropartphys.2016.01.004</a> 
 </p>
 
 <p class="article">
   ИЗУЧЕНИЕ ЭНЕРГЕТИЧЕСКОГО СПЕКТРА И МАССОВОГО СОСТАВА ПЕРВИЧНЫХ КОСМИЧЕСКИХ ЛУЧЕЙ В ОБЛАСТИ ЭНЕРГИЙ 10^{18} –10^{20} ЭВ С ПОМОЩЬЮ АЭРОСТАТНОЙ УСТАНОВКИ В АНТАРКТИДЕ (ПРОЕКТ СФЕРА–АНТАРКТИДА)
   / Р. А. Антонов, Д. В. Чернов, Ю. И. Стожков
   // Краткие сообщения по физике ФИАН. — 2016. — Т. 43, № 2. — С. 48–58.
-  <br class="inline">
-  <a href="./Papers/Publications/2016_КраткСообщПоФизике_proekt-sfera-antarktida.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="https://www.elibrary.ru/item.asp?id=25657753" target="_blank" rel="noopener noreferrer"><button class="edn">EDN: VPMEON</button></a>
-  <br class="inline">
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2016_КраткСообщПоФизике_proekt-sfera-antarktida.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn edn" href="https://www.elibrary.ru/item.asp?id=25657753" target="_blank" rel="noopener noreferrer">EDN: VPMEON</a>
+  <br>
   Перевод:
-  <br class="inline">
+  <br>
   Study of the energy spectrum and mass composition of primary cosmic rays in the energy range of 1018–1020 eV using a balloon setup in Antarctica (SPHERE-Antarctica project)
   / R. A. Antonov, D. V. Chernov, Yu. I. Stozhkov
   // Bulletin of the Lebedev Physics Institute. 2016. Т. 43. № 2. С. 80-86.
-  <br class="inline">
-  <a href="./Papers/Publications/2016_BullLebInst_Antonov_proekt-sfera-antarktida_S106833561602007X.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.3103/S106833561602007X" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.3103/S106833561602007X</button></a> 
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2016_BullLebInst_Antonov_proekt-sfera-antarktida_S106833561602007X.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.3103/S106833561602007X" target="_blank" rel="noopener noreferrer">DOI: 10.3103/S106833561602007X</a> 
 </p>
 
 <p class="article">
   Исследование космических лучей в Антарктиде
   / Антонов Р. А., Роганова Т. М., Чернов Д. В.
   // Природа. — 2016. — Т. 1208, № 4. — С. 86–87.
-  <br class="inline">
-  <a href="./Papers/Publications/2016_04_nov_nauki.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="https://priroda.ras.ru/pdf/2016_04.pdf" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
-  <a href="https://priroda.ras.ru/" target="_blank" rel="noopener noreferrer"><button class="other">Журнал</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2016_04_nov_nauki.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn online" href="https://priroda.ras.ru/pdf/2016_04.pdf" target="_blank" rel="noopener noreferrer">online</a>
+  <a class="btn other" href="https://priroda.ras.ru/" target="_blank" rel="noopener noreferrer">Журнал</a>
 </p>
 
   <hr>
@@ -852,61 +776,61 @@
 <p class="article">Исследование чувствительности к химическому составу ПКЛ по данным установки СФЕРА-2
   / Чернов Д.В., Антонов Р.А., Аулова Т.В., Бесшапов С.П., Бонвеч Е.А., Галкин В.И., Джатдоев Т.А., Петкун А.С., Подгрудков Д.А., Роганова Т.М., Сысоева Т.И., Мир Фингер, Мих Фингер, Шаулов С.Б.
   // Известия Российской академии наук. Серия физическая. — 2015. — Т. 79, № 3. — С. 392–394.
-  <br class="inline">
-  <a href="./Papers/Publications/2015_IFI_Chernov_.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="https://doi.org/10.7868/S036767651503014X" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.7868/S036767651503014X</button></a>
-  <a href="https://www.elibrary.ru/item.asp?id=23103380" target="_blank" rel="noopener noreferrer"><button class="edn">EDN: TLOVZJ</button></a>
-  <br class="inline">
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2015_IFI_Chernov_.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.7868/S036767651503014X" target="_blank" rel="noopener noreferrer">DOI: 10.7868/S036767651503014X</a>
+  <a class="btn edn" href="https://www.elibrary.ru/item.asp?id=23103380" target="_blank" rel="noopener noreferrer">EDN: TLOVZJ</a>
+  <br>
   Перевод:
-  <br class="inline">
+  <br>
   Investigation of SPHERE-2 Data Sensitivity to Chemical Composition of Primary Cosmic Rays
   / D. V. Chernov, R. A. Antonov, T. V. Aulova, S. P. Besshapov, E. A. Bonvech, V. I. Galkin, T. A. Dzhatdoev, A. S. Petkun, D. A. Podgrudkov, T. M. Roganova, T. I. Sysoeva, Mir. Finger, Mikh. Finger, and S. B. Shaulov 
   // <em>Bulletin of the Russian Academy of Sciences: Physics</em>. 2015. — Vol. 79, no. 3. — P. 359-361.
-  <br class="inline">
-  <a href="./Papers/Publications/2015_BRAS_Chernov_S1062873815030144.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="https://doi.org/10.3103/S1062873815030144" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.3103/S1062873815030144</button></a>
-  <br class="inline">
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2015_BRAS_Chernov_S1062873815030144.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.3103/S1062873815030144" target="_blank" rel="noopener noreferrer">DOI: 10.3103/S1062873815030144</a>
+  <br>
 </p>
 
 <p class="article">
   Event-by-event study of CR composition with the SPHERE experiment using the 2013 data
   / Anotov R.A., Aulova T.V., Bonvech E.A., Chernov D.V., Dzhatdoev T.A., Finger Mih, Galkin V.I., Podgrudkov D.A., Roganova T.M.
   // Journal of Physics: Conference Series. — 2015. — Vol. 632, no. 012090. — P. 1–8.
-  <br class="inline">
-  <a href="./Papers/Publications/2015_JPConfSer_Antonov_Event_by_event_632_012090.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.1088/1742-6596/632/1/012090" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.1088/1742-6596/632/1/012090</button></a> 
-  <a href="https://arxiv.org/abs/1503.04998" target="_blank" rel="noopener noreferrer"><button class="arXiv">arXiv.1503.04998</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2015_JPConfSer_Antonov_Event_by_event_632_012090.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.1088/1742-6596/632/1/012090" target="_blank" rel="noopener noreferrer">DOI: 10.1088/1742-6596/632/1/012090</a> 
+  <a class="btn arXiv" href="https://arxiv.org/abs/1503.04998" target="_blank" rel="noopener noreferrer">arXiv.1503.04998</a>
 </p>
 
 <p class="article">
   Results and prospects on registration of reflected Cherenkov light of EAS from cosmic particles above 10^{15} eV
   / R.A. Antonov, T.V. Aulova, E.A. Bonvech, D.V. Chernov, T.A. Dzhatdoev, Mich. Finger, Mir. Finger, V.I. Galkin, D.A. Podgrudkov, T.M. Roganova
   // Proceedings, 20th International Conference on Particles and Nuclei (PANIC 14): Hamburg, Germany, August 24-29, 2014, 411-415
-  <br class="inline">
-  <a href="./Papers/Publications/2015_ArXiv_Antonov_1503.04716v1.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.3204/DESY-PROC-2014-04/152" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.3204/DESY-PROC-2014-04/152</button></a> 
-  <a href="https://arxiv.org/abs/1503.04716" target="_blank" rel="noopener noreferrer"><button class="arXiv">arXiv.1503.04716</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2015_ArXiv_Antonov_1503.04716v1.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.3204/DESY-PROC-2014-04/152" target="_blank" rel="noopener noreferrer">DOI: 10.3204/DESY-PROC-2014-04/152</a> 
+  <a class="btn arXiv" href="https://arxiv.org/abs/1503.04716" target="_blank" rel="noopener noreferrer">arXiv.1503.04716</a>
 </p>
 
 <p class="article">
   Регистрация отражённого черенковского света ШАЛ в эксперименте "СФЕРА" как метод изучения космических лучей сверхвысоких энергий
   / Чернов Д.В., Антонов Р.А., Аулова Т.В., Бонвеч Е.А., Джатдоев Т.А., Галкин В.И., Подгрудков Д.А., Роганова Т.М.
   // Физика элементарных частиц и атомного ядра. — 2015. — Т. 46, № 1. — С. 115–166.
-  <br class="inline">
-  <a href="./Papers/Publications/2015_ЭЧАЯ_Antonov.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://wwwinfo.jinr.ru/publish/Pepan/v-46-1/04_anton.pdf" target="_blank" rel="noopener noreferrer"><button class="online">Online pdf</button></a> 
-  <a href="http://www1.jinr.ru/Pepan/v-46-rus.html#p1" target="_blank" rel="noopener noreferrer"><button class="other">Журнал</button></a>
-  <a href="https://www.elibrary.ru/item.asp?id=48560740" target="_blank" rel="noopener noreferrer"><button class="edn">EDN: FMZVYY</button></a>
-  <br class="inline">
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2015_ЭЧАЯ_Antonov.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn online" href="http://wwwinfo.jinr.ru/publish/Pepan/v-46-1/04_anton.pdf" target="_blank" rel="noopener noreferrer">Online pdf</a> 
+  <a class="btn other" href="http://www1.jinr.ru/Pepan/v-46-rus.html#p1" target="_blank" rel="noopener noreferrer">Журнал</a>
+  <a class="btn edn" href="https://www.elibrary.ru/item.asp?id=48560740" target="_blank" rel="noopener noreferrer">EDN: FMZVYY</a>
+  <br>
   Перевод:
-  <br class="inline">
+  <br>
   Detection of reflected Cherenkov light from extensive air showers in the SPHERE experiment as a method of studying superhigh energy cosmic rays
   / Chernov D.V., Antonov R.A., Aulova T.V., Bonvech E.A., Galkin V.I., Dzhatdoev T.A., Podgrudkov D.A., Roganova T.M.
   // Physics of Particles and Nuclei. — 2015. — Vol. 46, no. 1. — P. 60–93.
-  <br class="inline">
-  <a href="./Papers/Publications/2015_PhysPartNucl_Antonov15b.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.1134/S1063779615010025" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.1134/S1063779615010025</button></a> 
-  <a href="https://rdcu.be/epjMp" target="_blank" rel="noopener noreferrer"><button class="sharedit">SharedIt pdf</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2015_PhysPartNucl_Antonov15b.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.1134/S1063779615010025" target="_blank" rel="noopener noreferrer">DOI: 10.1134/S1063779615010025</a> 
+  <a class="btn sharedit" href="https://rdcu.be/epjMp" target="_blank" rel="noopener noreferrer">SharedIt pdf</a>
 </p>
 
 
@@ -917,49 +841,49 @@
   РЕКОНСТРУКЦИЯ СПЕКТРА ВСЕХ ЯДЕР И ИССЛЕДОВАНИЕ ЯДЕРНОГО СОСТАВА ПКЛ В ЭКСПЕРИМЕНТЕ СФЕРА
   / Антонов Р.А., Бесшапов С.П., Бонвеч Е.А., Галкин В.И., Джатдоев Т.А., Кабанова Н.Н., Петкун А.С., Подгрудков Д.А., Роганова Т.М., Сысоева Т.И., Мир Фингер, Мих Фингер, Чернов Д.В., Шаулов С.Б.
   // Известия Российской академии наук. Серия физическая. 2013. Т. 77, № 11. С. 1564–1567.
-  <br class="inline">
-  <a href="./Papers/Publications/2013_IFI_Antonov.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="https://doi.org/10.7868/S0367676513110069" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.7868/S0367676513110069</button></a>
-  <a href="https://www.elibrary.ru/item.asp?id=20447373" target="_blank" rel="noopener noreferrer"><button class="edn">EDN: RFLRYF</button></a>
-  <br class="inline">
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2013_IFI_Antonov.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.7868/S0367676513110069" target="_blank" rel="noopener noreferrer">DOI: 10.7868/S0367676513110069</a>
+  <a class="btn edn" href="https://www.elibrary.ru/item.asp?id=20447373" target="_blank" rel="noopener noreferrer">EDN: RFLRYF</a>
+  <br>
 </p>
 
 <p class="article">
   Status of the SPHERE experiment
   /  Antonov R.A., Beschapov S.P., Bonvech E.A., Chernov D.V., Dzhatdoev T.A., Finger Mir, Finger M., Galkin V.I., Kabanova N.N., Petkun A.S., Podgrudkov D.A., Roganova T.M., Shaulov S.B., Sysoeva T.I.
   // Journal of Physics: Conference Series. — 2013. — Vol. 409, no. 1. — P. 12094–12097.
-  <br class="inline">
-  <a href="./Papers/Publications/2013_JPConfSer_Antonov_Status_409_012094.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.1088/1742-6596/409/1/012094" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.1088/1742-6596/409/1/012094</button></a> 
-  <a href="https://arxiv.org/abs/1210.1365" target="_blank" rel="noopener noreferrer"><button class="arXiv">arXiv.1210.1365</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2013_JPConfSer_Antonov_Status_409_012094.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.1088/1742-6596/409/1/012094" target="_blank" rel="noopener noreferrer">DOI: 10.1088/1742-6596/409/1/012094</a> 
+  <a class="btn arXiv" href="https://arxiv.org/abs/1210.1365" target="_blank" rel="noopener noreferrer">arXiv.1210.1365</a>
 </p>
 
 <p class="article">
   Results on the primary CR spectrum and composition reconstructed with the SPHERE-2 detector
   / Antonov R.A., Beschapov S.P., Bonvech E.A., Chernov D.V., Dzhatdoev T.A., Finger Mir, Finger Mix, Galkin V.I., Kabanova N.V., Petkun A.S., Podgrudkov D.A., Roganova T.M., Shaulov S.B., Sysoeva T.I.
   // Journal of Physics: Conference Series. — 2013. — Vol. 409, no. 1. — P. 012088–012091.
-  <br class="inline">
-  <a href="./Papers/Publications/2013_JPConfSer_Antonov_Results_409_012088.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.1088/1742-6596/409/1/012088" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.1088/1742-6596/409/1/012088</button></a> 
-  <a href="https://arxiv.org/abs/1210.1360" target="_blank" rel="noopener noreferrer"><button class="arXiv">arXiv.1210.1360</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2013_JPConfSer_Antonov_Results_409_012088.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.1088/1742-6596/409/1/012088" target="_blank" rel="noopener noreferrer">DOI: 10.1088/1742-6596/409/1/012088</a> 
+  <a class="btn arXiv" href="https://arxiv.org/abs/1210.1360" target="_blank" rel="noopener noreferrer">arXiv.1210.1360</a>
 </p>
 
 <p class="article">
   Status of the SPHERE Experiment 2013
   / Antonov R., Aulova T., Beschapov S., Bonvech E., Chernov D., Dzhatdoev T., Finger MiR., Finger M., Galkin V., Kabanova N., Petkun A., Podgrudkov D., Roganova T., Shaulov S., Sysoeva, T.
   // 33rd International Cosmic Ray Conference, held 2-9 July 2013 in Rio de Janeiro, Brazil. 2013, p.1974
-  <br class="inline">
-  <a href="./Papers/Publications/2013_ICRC_Antonov_Status.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="https://ui.adsabs.harvard.edu/abs/2013ICRC...33.1974A/abstract" target="_blank" rel="noopener noreferrer"><button class="ads">ADS</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2013_ICRC_Antonov_Status.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn ads" href="https://ui.adsabs.harvard.edu/abs/2013ICRC...33.1974A/abstract" target="_blank" rel="noopener noreferrer">ADS</a>
 </p>
 
 <p class="article">
   First Detailed Reconstruction of the Primary Cosmic Ray Energy Spectrum Using Reflected Cherenkov Light
   / Antonov R. A., Aulova T. V., Beschapov S. P., Bonvech E. A., Chernov D. V., Dzhatdoev T. A., Finger Mir., Finger Mix., Galkin V. I., Kabanova N. V., Petkun A. S., Podgrudkov D. A., Roganova T. M., Shaulov S. B., Sysoeva T. I.
   // 33rd International Cosmic Ray Conference, held 2-9 July 2013 in Rio de Janeiro, Brazil. 2013, p.615
-  <br class="inline">
-  <a href="./Papers/Publications/2013_ICRC_Antonov_First.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="https://ui.adsabs.harvard.edu/abs/2013ICRC...33..615A/abstract" target="_blank" rel="noopener noreferrer"><button class="ads">ADS</button></a> 
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2013_ICRC_Antonov_First.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn ads" href="https://ui.adsabs.harvard.edu/abs/2013ICRC...33..615A/abstract" target="_blank" rel="noopener noreferrer">ADS</a> 
 </p>
 
 
@@ -970,38 +894,38 @@
   ЭКСПЕРИМЕНТ СФЕРА: БАЙКАЛ 2010 Г
   / Антонов Р.А., Бесшапов С.П., Бонвеч Е.А., Галкин В.И., Джатдоев Т.А., Петкун А.С., Подгрудков Д.А., Роганова Т.М., Сысоева Т.И., Фингер Мих, Фингер Мир, Чернов Д.В., Шаулов С.Б.
   // Известия Российской академии наук. Серия физическая. — 2011. — Т. 75, № 6. — С. 923–925.
-  <br class="inline">
-  <a href="./Papers/Publications/2011_IFI_Antonov.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="https://www.elibrary.ru/item.asp?id=16525898" target="_blank" rel="noopener noreferrer"><button class="edn">EDN: NXQNYP</button></a>
-  <br class="inline">
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2011_IFI_Antonov.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn edn" href="https://www.elibrary.ru/item.asp?id=16525898" target="_blank" rel="noopener noreferrer">EDN: NXQNYP</a>
+  <br>
   Перевод:
-  <br class="inline">
+  <br>
   The SPHERE experiment: Baikal 2010
   / Antonov R.A., Besshapov S.P., Bonvech E.A., Galkin V.I., Dzhatdoev T.A., Petkun A.S., Podgrudkov D.A., Roganova T.M., Sysoeva T.I., Finger M., Chernov D.V., Shaulov S.B.
   // Bulletin of the Russian Academy of Sciences: Physics. — 2011. — Vol. 75, no. 6. — P. 872–874.
-  <br class="inline">
-  <a href="./Papers/Publications/2011_BRAS_Antonov_S1062873811030087.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.1134/S0367676511060445" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.1134/S0367676511060445</button></a>
-  <br class="inline">
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2011_BRAS_Antonov_S1062873811030087.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.1134/S0367676511060445" target="_blank" rel="noopener noreferrer">DOI: 10.1134/S0367676511060445</a>
+  <br>
 </p>
 
 <p class="article">
   РАЗДЕЛЕНИЕ ГРУПП ЯДЕР ПКЛ С ЭНЕРГИЯМИ 10^{15}-10^{16} ЭВ С ПОМОЩЬЮ ПРОСТРАНСТВЕННО-УГЛОВОГО РАСПРЕДЕЛЕНИЯ ЧЕРЕНКОВСКОГО СВЕТА ШАЛ
   / ГАЛКИН В.И., ДЖАТДОЕВ Т.А.
   // Известия Российской академии наук. Серия физическая. 2011. Т. 75, № 3. С. 338–341.
-  <br class="inline">
-  <a href="./Papers/Publications/2011_IFI_Galkin_Razdelenie.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="https://www.elibrary.ru/item.asp?id=16311611" target="_blank" rel="noopener noreferrer"><button class="edn">EDN: NSYQAN</button></a>
-  <br class="inline">
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2011_IFI_Galkin_Razdelenie.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn edn" href="https://www.elibrary.ru/item.asp?id=16311611" target="_blank" rel="noopener noreferrer">EDN: NSYQAN</a>
+  <br>
   Перевод:
-  <br class="inline">
+  <br>
   Classifying groups of PCR nuclei with energies of 10^{15}-10^{16} eV according to the spatial-angular distribution of EAS Cherenkov light
   / Galkin V.I., Dzhatdoev T.A.
   // Bulletin of the Russian Academy of Sciences: Physics. 2011. Vol. 75, no. 3. P. 309–312.
-  <br class="inline">
-  <a href="./Papers/Publications/2011_BRAS_Galkin_S1062873811030166.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.3103/S1062873811030166" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.3103/S1062873811030166</button></a>
-  <br class="inline">
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2011_BRAS_Galkin_S1062873811030166.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.3103/S1062873811030166" target="_blank" rel="noopener noreferrer">DOI: 10.3103/S1062873811030166</a>
+  <br>
 </p>
  
 
@@ -1011,18 +935,18 @@
 <p class="article">О чувствительности пространственно-углового распределения черенковского света широких атмосферных ливней к массовому составу первичных космических лучей с энергиями 10<sup>15</sup> - 10<sup>16</sup> эВ 
   / В.И. Галкин, Т.А. Джатдоев 
   // Вестн. Моск. ун-та. Сер. 3. Физ. Астрон. 2010. № 3. С. 37
-  <br class="inline">
-  <a href="./Papers/Publications/2010_VMU_Galkin_.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://vmu.phys.msu.ru/abstract/2010/3/10-3-37/" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
-  <br class="inline">
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2010_VMU_Galkin_.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn online" href="http://vmu.phys.msu.ru/abstract/2010/3/10-3-37/" target="_blank" rel="noopener noreferrer">online</a>
+  <br>
   перевод: 
-  <br class="inline">
+  <br>
   On the sensitivity of the spatial-angular distribution of the Cherenkov light in extensive air showers to the mass composition of primary cosmic rays with energies of 10<sup>15</sup>–10<sup>16</sup> eV. 
   / Galkin V.I., Dzhatdoev T.A. 
   // <em>Moscow Univ. Phys.</em> <strong>65</strong>, 195–202 (2010) 
-  <br class="inline">
-  <a href="./Papers/Publications/2010_MUPB_Galkin_S0027134910030082.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="https://doi.org/10.3103/S0027134910030082" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.3103/S0027134910030082</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2010_MUPB_Galkin_S0027134910030082.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.3103/S0027134910030082" target="_blank" rel="noopener noreferrer">DOI: 10.3103/S0027134910030082</a>
 </p>
 
   <hr>
@@ -1032,27 +956,27 @@
   Experiment SPHERE status 2008
   / Shaulov S.B., Besshapov S.P., Kabanova N.V., Sysoeva T.I., Antonov R.A., Anyuhina A.M., Bronvech E.A., Chernov D.V., Galkin V.I., Tkaczyk W., Finger M., Sonsky M.
   //  Nuclear Physics B - Proceedings Supplements, том 196, № 12, с. 403-406
-  <br class="inline">
-  <a href="./Papers/Publications/2009_Nuclear-Physics-B_Shaulov.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.1016/j.nuclphysbps.2009.09.077" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.1016/j.nuclphysbps.2009.09.077</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2009_Nuclear-Physics-B_Shaulov.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.1016/j.nuclphysbps.2009.09.077" target="_blank" rel="noopener noreferrer">DOI: 10.1016/j.nuclphysbps.2009.09.077</a>
 </p>
 
 <p class="article">
   Метод регистрации спектра протонов ПКЛ в области энергий > 10^16 эВ
   / Анохина А.М., Антонов Р.А., Бонвеч Е.А., Галкин В.И., Джатдоев Т.А., Кириллов А.А., Роганова Т.М., Чернов Д.В., Шаулов С.Б.
   // Краткие сообщения по физике, издательство Физ. ин-т им. П.Н. Лебедева (М.), том 36, № 5, с. 32-38
-  <br class="inline">
-  <a href="./Papers/Publications/2009_BulletinFIAN_Kratkie_soobsh_rus.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="https://ksf.lebedev.ru/contents.php?post=1&amp;year=2009&amp;number=05&amp;z=0" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a> 
-  <br class="inline">
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2009_BulletinFIAN_Kratkie_soobsh_rus.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn online" href="https://ksf.lebedev.ru/contents.php?post=1&amp;year=2009&amp;number=05&amp;z=0" target="_blank" rel="noopener noreferrer">online</a> 
+  <br>
   перевод:
-  <br class="inline">
+  <br>
   Method for measuring the PCR proton spectrum in the energy range of > 10^{16} eV
   / Anokhina A.M., Antonov R.A., Bonvech E.A., Galkin V.I., Dzhatdoev T.A., Kirillov A.A., Roganova T.M., Chernov D.V., Shaulov S.B.
   // Bulletin of the Lebedev Physics Institute, том 36, № 5, с. 146-149
-  <br class="inline">
-  <a href="./Papers/Publications/2009_BulletinFIAN_Kratkie_soobsh_eng.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.3103/S1068335609050042" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.3103/S1068335609050042</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2009_BulletinFIAN_Kratkie_soobsh_eng.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.3103/S1068335609050042" target="_blank" rel="noopener noreferrer">DOI: 10.3103/S1068335609050042</a>
 </p>
 
   <hr>
@@ -1062,17 +986,17 @@
   Статус эксперимента СФЕРА на 2008 год
   / Д.В.Чернов, А.М.Анохина, Р.А.Антонов, Е.А.Бонвеч, Н.М.Буднев, В.И.Галкин, Т.А.Джатдоев, М.И.Панасюк, Т.И.Сысоева, Б.М.Сабиров, Мир.Фингер, Мих.Фингер, С.Б.Шаулов, М.Шонски
   // 30-я РККЛ, Санкт-Петербург, 2008
-  <br class="inline">
-  <a href="./Papers/Publications/2008_30RKKL_sphere.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2008_30RKKL_sphere.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
 </p>
 
 <p class="article">
   Experiment SPHERE status 2006 and CR composition determination by means of Cherenkov light LDF
   / Antonov R.A., Anyuhina A.M., Bronvech E.A., Chernov D.V., Galkin V.I., Lubnin A.A., Pushkarev D.A., Sysoeva T.I., Shaulov S.B., Shihaliev F.O., Tkaczyk W., Finger M., Sonsky M.
   // Nuclear Physics B (Proceedings Supplements), Volume 175, p. 194-197.
-  <br class="inline">
-  <a href="./Papers/Publications/2008_Nuclear-Physics-B_Antonov.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.1016/j.nuclphysbps.2007.10.034" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.1016/j.nuclphysbps.2007.10.034</button></a> 
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2008_Nuclear-Physics-B_Antonov.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.1016/j.nuclphysbps.2007.10.034" target="_blank" rel="noopener noreferrer">DOI: 10.1016/j.nuclphysbps.2007.10.034</a> 
 </p>
 
 <p class="article">
@@ -1080,18 +1004,18 @@
   / Anokhina A. M., Antonov R. A., Bonvech, E. A., Chernov D. V., Galkin V. I., Panasyuk M. I., Prosin V. V., Pushkarev D. A., Shaulov S. B., Shihaliev F. O., Sysoeva T. I., Sabirov B. M., Tkachev L. G., Finger M., Sonsky M.
   // Proceedings of the 30th International Cosmic Ray Conference. July 3 - 11, 2007, Mérida, Yucatán, Mexico. 
   Universidad Nacional Autónoma de México, Mexico City, Mexico, 2008. Volume 5, p.945-948
-  <br class="inline">
-  <a href="./Papers/Publications/2007_30icrc_0438.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="https://ui.adsabs.harvard.edu/abs/2008ICRC....5..945A/abstract" target="_blank" rel="noopener noreferrer"><button class="ads">ADS</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2007_30icrc_0438.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn ads" href="https://ui.adsabs.harvard.edu/abs/2008ICRC....5..945A/abstract" target="_blank" rel="noopener noreferrer">ADS</a>
 </p>
 
 <p class="article">Optical and data acquisition system for the SPHERE-2 detector
   / Chernov D. V., Antonov R. A., Bonvech E. A., Shirokov A. V.
   // Proceedings of the 30th International Cosmic Ray Conference. July 3 - 11, 2007, Mérida, Yucatán, Mexico. 
   Universidad Nacional Autónoma de México, Mexico City, Mexico, 2008. Volume 5, p.941-944
-  <br class="inline">
-  <a href="./Papers/Publications/2007_30icrc_0435.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="https://ui.adsabs.harvard.edu/abs/2008ICRC....5..941C/abstract" target="_blank" rel="noopener noreferrer"><button class="ads">ADS</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2007_30icrc_0435.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn ads" href="https://ui.adsabs.harvard.edu/abs/2008ICRC....5..941C/abstract" target="_blank" rel="noopener noreferrer">ADS</a>
 </p>
 
 
@@ -1102,18 +1026,18 @@
   МЕТОД АНАЛИЗА МАССОВОГО СОСТАВА ЧАСТИЦ ПЕРВИЧНЫХ КОСМИЧЕСКИХ ЛУЧЕЙ ПРИМЕНИТЕЛЬНО К УСТАНОВКЕ СФЕРА-2
   /  Анохина А.М., Антонов Р.А., Бонвеч Е.А., Галкин В.И., Сысоева Т.И., Ткачев Л.Г., Фингер М., Чернов Д.В., Шаулов С.Б., Шонски М. 
   // Известия Российской академии наук. Серия физическая. — 2007. — Т. 71, № 4. — С. 524–526.
-  <br class="inline">
-  <a href="https://elibrary.ru/item.asp?id=9517449" target="_blank" rel="noopener noreferrer"><button class="edn">EDN: IAHARH</button></a>
-  <br class="inline">
+  <br>
+  <a class="btn edn" href="https://elibrary.ru/item.asp?id=9517449" target="_blank" rel="noopener noreferrer">EDN: IAHARH</a>
+  <br>
   Перевод:
-  <br class="inline">
+  <br>
   Method for mass analysis of primary cosmic ray particles with the SPHERE-2 system
   / Anokhina A.M., Antonov R.A., Bonvech E.A., Galkin V.I., Sysoeva T.I., Tkachev L.G., Finger M., Chernov D.V., Shaulov S.B., Shonski M.
   // Bulletin of the Russian Academy of Sciences: Physics. — 2007. — Vol. 71, no. 4. — P. 506–509.
-  <br class="inline">
-  <a href="./Papers/Publications/2007_BRAS_Anokhina.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.3103/S106287380704020X" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.3103/S106287380704020X</button></a>
-  <br class="inline">
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2007_BRAS_Anokhina.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.3103/S106287380704020X" target="_blank" rel="noopener noreferrer">DOI: 10.3103/S106287380704020X</a>
+  <br>
 </p>
 
 
@@ -1124,9 +1048,9 @@
   Antarctic balloon-borne detector of high-energy cosmic rays (SPHERE project)
   / Antonov R.A., Chernov D.V., Korosteleva E.E., Kuzmichev L.A., Maksimuk O.A., Panasyuk M.I., Chernikov S.P., Sysoeva T.I., Slavatinsky S.A., Shauov S.B., Tkaczyk W., Finger M., Sonsky M.
   // Radiation Physics and Chemistry. — 2006. — Vol. 75, no. 8. — P. 887–890.
-  <br class="inline">
-  <a href="./Papers/Publications/2006_RPC-s2.0-S0969806X05003567.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.1016/j.radphyschem.2005.12.013" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.1016/j.radphyschem.2005.12.013</button></a> 
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/2006_RPC-s2.0-S0969806X05003567.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.1016/j.radphyschem.2005.12.013" target="_blank" rel="noopener noreferrer">DOI: 10.1016/j.radphyschem.2005.12.013</a> 
 </p>
 
 
@@ -1137,32 +1061,16 @@
   СТАТУС АЭРОСТАТНОГО ЭКСПЕРИМЕНТА ПО ИЗУЧЕНИЮ КОСМИЧЕСКИХ ЛУЧЕЙ ПРЕДЕЛЬНО ВЫСОКИХ ЭНЕРГИЙ (ЭКСПЕРИМЕНТ СФЕРА)
   / Антонов Р.А., Коростелева Е.Е., Кузьмичев Л.А., Максимук О.А., Панасюк М.И., Перельдик А.В., Сенанов А.С., Чернов Д.В., Славатинский С.А., Сысоева Т.И., Шаулов С.Б., Фингер М., Лукин В.В., Кучин В.А.
   // Известия Российской академии наук. Серия физическая. — 2004. — Т. 68, № 11. — С. 1637–1639.
-  <br class="inline">
+  <br>
   <!--
-  <a href="./Papers/Publications/" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: *****</button></a> 
-  <a href="https://arxiv.org/abs/" target="_blank" rel="noopener noreferrer"><button class="arXiv">arXiv.</button></a>
-  <a href="" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
-  <a href="https://rdcu.be/" target="_blank" rel="noopener noreferrer"><button class="sharedit">SharedIt pdf</button></a> -->
+  <a class="btn pdf" href="./Papers/Publications/" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/" target="_blank" rel="noopener noreferrer">DOI: *****</a> 
+  <a class="btn arXiv" href="https://arxiv.org/abs/" target="_blank" rel="noopener noreferrer">arXiv.</a>
+  <a class="btn online" href="" target="_blank" rel="noopener noreferrer">online</a>
+  <a class="btn sharedit" href="https://rdcu.be/" target="_blank" rel="noopener noreferrer">SharedIt pdf</a> -->
 </p>
 
-
-<!-- шаблон 
-<p class="article">
-  
-  / 
-  // 
-  <br class="inline">
-  <a href="./Papers/Publications/" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: *****</button></a> 
-  <a href="https://arxiv.org/abs/" target="_blank" rel="noopener noreferrer"><button class="arXiv">arXiv.</button></a>
-  <a href="" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
-  <a href="https://rdcu.be/" target="_blank" rel="noopener noreferrer"><button class="sharedit">SharedIt pdf</button></a>
-</p>
--->
-
-
-  <hr>
+<hr>
   <hr>
   <hr>
   <h2>1999 г.</h2>
@@ -1172,25 +1080,25 @@
   / Antonov, R. A.
   // Topics in Cosmic-Ray Astrophysics; Horizons in World Physics, Vol. 230, ISBN 1-56072-658-X. Edited by Michael A. DuVernois. 
   Published by Nova Science Publishers, Inc., Commack, New York, 1999, p.37
-  <br class="inline">
-  <a href="https://ui.adsabs.harvard.edu/abs/1999tcra.conf...37A/abstract" target="_blank" rel="noopener noreferrer"><button class="ads">ADS</button></a>
+  <br>
+  <a class="btn ads" href="https://ui.adsabs.harvard.edu/abs/1999tcra.conf...37A/abstract" target="_blank" rel="noopener noreferrer">ADS</a>
 </p> 
 
 <p class="article"> 
   First results of primary cosmic ray spectrum measurements using balloon-borne detector SPHERE
   / R. A. Antonov, D. V. Chernov, E. A. Petrova, T. I. Sysojeva, W. Tkaczyk
   // Proceedings of the 26th International Cosmic Ray Conference. August 17-25, 1999. Salt Lake City, Utah, USA. Volume 1., p.313
-  <br class="inline">
-  <a href="./Papers/Publications/1999_ICRC_1_313A_harvardscan.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="https://ui.adsabs.harvard.edu/abs/1999ICRC....1..313A/abstract" target="_blank" rel="noopener noreferrer"><button class="ads">ADS</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/1999_ICRC_1_313A_harvardscan.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn ads" href="https://ui.adsabs.harvard.edu/abs/1999ICRC....1..313A/abstract" target="_blank" rel="noopener noreferrer">ADS</a>
 </p> 
 
 <p class="article">
   Измерение энергетического спектра ПКЛ в области энергий 10--100 ПэВ с помощью аэростатной установки "СФЕРА"
   /  Антонов Р.А., Петрова Е.А., Сысоева Т.И., Федоров А.Н., Чернов Д.В.
   // Известия Российской академии наук. Серия физическая. 1999. Т. 63, № 3. С. 520–524.
-  <br class="inline">
-  <a href="https://izv-fiz.ru/wp-content/uploads/2022/05/1999-63-03-Contents.pdf" target="_blank" rel="noopener noreferrer"><button class="other">Содержание номера</button></a>
+  <br>
+  <a class="btn other" href="https://izv-fiz.ru/wp-content/uploads/2022/05/1999-63-03-Contents.pdf" target="_blank" rel="noopener noreferrer">Содержание номера</a>
 </p>
 
   <hr>
@@ -1200,17 +1108,17 @@
   Air shower Cherenkov light measurements using balloon-borne detector
   / Antonov R.A., Chernov D.V., Petrova E.A., Sysojeva T.I., Tkaczyk W.
   // Proc. 16 European Cosmic Ray Symposium, Madrid
-  <br class="inline">
+  <br>
 </p>
 
 <p class="article"> 
   Balloon borne detector for cosmic ray energy spectrum measurements and its possibilities in connection with AIRWATCH experiment
   / R. A. Antonov, D. V. Chernov, A. N. Fedorov, E. E. Korosteleva, M. I. Panasyuk, E. A. Petrova
   // AIP Conf. Proc. 433, 367–372 (1998)
-  <br class="inline">
-  <a href="./Papers/Publications/1998_AIP_maryl_original.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="https://doi.org/10.1063/1.56123" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.1063/1.56123</button></a>
-  <a href="https://ui.adsabs.harvard.edu/abs/1998AIPC..433..367A/abstract" target="_blank" rel="noopener noreferrer"><button class="ads">ADS</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/1998_AIP_maryl_original.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.1063/1.56123" target="_blank" rel="noopener noreferrer">DOI: 10.1063/1.56123</a>
+  <a class="btn ads" href="https://ui.adsabs.harvard.edu/abs/1998AIPC..433..367A/abstract" target="_blank" rel="noopener noreferrer">ADS</a>
 </p> 
 
   <hr>
@@ -1219,23 +1127,23 @@
 <p class="article">Primary cosmic ray spectrum measured using Cherenkov light reflected from the snow surface 
   / Antonov R.A., Chernov D.V., Fedorov A.N., Petrova E.A. 
   // <em>Nuclear Physics B - Proceedings Supplements</em>, 52, <strong>3</strong>, 182-184, 1997
-  <br class="inline">
-  <a href="./Papers/Publications/1997_Nuclear-Physics-B_Antonov.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://dx.doi.org/10.1016/S0920-5632(96)00876-6" target="_blank" rel="noopener noreferrer"><button class="doi">DOI: 10.1016/S0920-5632(96)00876-6</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/1997_Nuclear-Physics-B_Antonov.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn doi" href="https://doi.org/10.1016/S0920-5632(96)00876-6" target="_blank" rel="noopener noreferrer">DOI: 10.1016/S0920-5632(96)00876-6</a>
 </p>
 
 <p class="article">Primary Cosmic Ray Spectrum Measured Using Cherenkov Light Reflected from the Snow Surface 
   / Antonov R.A., Chernov D.V., Fedorov A.N., Korosteleva E.E., Petrova E.A., Sysojeva T.I., Tkaczyk W. 
   // <em>Proc. of 25th ICRC</em>, <em>Durban</em>, том 4, с. 149-152, 1997
-  <br class="inline">
-  <a href="./Papers/Publications/1997_25ICRC_Durban.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="https://ui.adsabs.harvard.edu/abs/1997ICRC....4..149A/abstract" target="_blank" rel="noopener noreferrer"><button class="ads">ADS</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/1997_25ICRC_Durban.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn ads" href="https://ui.adsabs.harvard.edu/abs/1997ICRC....4..149A/abstract" target="_blank" rel="noopener noreferrer">ADS</a>
 </p>
 
 <p class="article">Cosmic Ray Spectrum Measured Using Cherenkov Light Reflected from the Snow Surface 
   / Antonov R.A., Chernov D.V., Fedorov A.N., Petrova E.A. 
   // <em>Proceedings of XV Cracow Summer School of Cosmology “The cosmic ray mass composition”, Lodz, 1996</em>, <em>Польша, г. Лодзь</em>, с. 183-189, 1997
-  <br class="inline">
+  <br>
 </p>
   
   <hr>
@@ -1244,35 +1152,35 @@
 <p class="article">Энергетический спектр первичных космических лучей с энергией 100—2000 ТэВ по данным установки TACT 
   / Р.А. Антонов, А.М. Анохина, В.И. Галкин, Е.Е. Коростелева, Л.А. Кузьмичев, К.В. Мандрицкая, Е.А. Петрова, Т.М. Роганова, Г.А. Самсонов, В. Ткачек 
   // <em>Вестник Московского университета. Серия 3: Физика, астрономия</em>, том 36, № 2. С. 33, 1995
-  <br class="inline">
-  <a href="./Papers/Publications/1995_VMU_2-033_Antonov_TACT_rus.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://vmu.phys.msu.ru/ru/abstract/1995/2/95-2-033/" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
-  <br class="inline">
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/1995_VMU_2-033_Antonov_TACT_rus.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn online" href="http://vmu.phys.msu.ru/ru/abstract/1995/2/95-2-033/" target="_blank" rel="noopener noreferrer">online</a>
+  <br>
   Перевод:
-  <br class="inline">
+  <br>
   Energy spectrum of primary cosmic rays with energies 100-2000 TeV as measured bу the ТАСТ setup
   / R.А. Antonov, А.М. Anokhina, V.I. Galkin, Е.Е. Korosteleva, L.А. Kuzmichev, К.V. Mandritskaya, Е.А. Petrova, Т.М. Roganova, G.А. Samsonov, and V. Tkachek
   // Moscow University Physics Bulletin 1995. Vol. 50, N 2. P. 31
-  <br class="inline">
-  <a href="./Papers/Publications/1995_VMU_2-31_Antonov_TACT_eng.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://vmu.phys.msu.ru/en/abstract/1995/2/95-2-033/" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/1995_VMU_2-31_Antonov_TACT_eng.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn online" href="http://vmu.phys.msu.ru/en/abstract/1995/2/95-2-033/" target="_blank" rel="noopener noreferrer">online</a>
 </p>
 
 <p class="article">Использование отраженного от снега черенковского света ШАЛ для измерения энергетического спектра первичных космических лучей высоких энергий 
   / Антонов Р.А., Петрова Е.А., Федоров А.Н. 
   // <em>Вестник Московского университета. Серия 3: Физика, астрономия</em>, том 36, № 4, с. 102-105, 1995
-  <br class="inline">
-  <a href="./Papers/Publications/1995_VMU_4-102_Antonov_rus.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://vmu.phys.msu.ru/ru/abstract/1995/4/95-4-102/" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
-  <br class="inline">
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/1995_VMU_4-102_Antonov_rus.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn online" href="http://vmu.phys.msu.ru/ru/abstract/1995/4/95-4-102/" target="_blank" rel="noopener noreferrer">online</a>
+  <br>
   перевод:
-  <br class="inline">
+  <br>
   The use of the CRS Cerenkov radiation reflected from snow for measuring the energy spectrum of high-energy primary cosmic rays.
   / Antonov, R. A., Petrova, E. A., Fedorov, A. N.
   // Moscow University Physics Bulletin 1995. Vol. 50, No. 4, p. 93 - 96.
-  <br class="inline">
-  <a href="./Papers/Publications/1995_MUPB_4-93_Antonov_eng.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="http://vmu.phys.msu.ru/en/abstract/1995/4/95-4-102/" target="_blank" rel="noopener noreferrer"><button class="online">online</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/1995_MUPB_4-93_Antonov_eng.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn online" href="http://vmu.phys.msu.ru/en/abstract/1995/4/95-4-102/" target="_blank" rel="noopener noreferrer">online</a>
 </p>
 
   <hr>
@@ -1281,8 +1189,8 @@
 <p class="article">Mathematical modeling of an experimental facility for the study of the primary energy spectrum of cosmic rays at energies of 10 to the 15th to 10 to the 20th eV
   / Antonov, R. A., Ivanenko, I. P., Kuzmin, V. A.
   // Vsesoiuznaia Konferentsiia po Kosmicheskim Lucham, Tbilisi, Georgian SSR, Apr. 1986 Akademiia Nauk SSSR, Izvestiia, Seriia Fizicheskaia (ISSN 0367-6765), vol. 50, Nov. 1986, p. 2217-2220.
-  <br class="inline">
-  <a href="https://ui.adsabs.harvard.edu/abs/1986IzSSR..50.2217A/abstract" target="_blank" rel="noopener noreferrer"><button class="ads">ADS</button></a>
+  <br>
+  <a class="btn ads" href="https://ui.adsabs.harvard.edu/abs/1986IzSSR..50.2217A/abstract" target="_blank" rel="noopener noreferrer">ADS</a>
 </p>
 
 
@@ -1293,10 +1201,10 @@
 <p class="article">Installation for Measuring the Primary Energy Spectrum of Cosmic Rays in the Energy Range Above 10^{15} - 10^{16} eV
   / Antonov, R. A., Ivanenko, I. P., Rubtsov, V. I.
   // Proceedings from the 14th International Cosmic Ray Conference, München, Germany, 15-29 August, 1975. Volume 9 (T Session), p.3360
-  <br class="inline">
-  <a href="./Papers/Publications/1975_ICRC_Antonov.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-  <a href="./Papers/Publications/1975_ICRC_Antonov_rus.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf rus</button></a>
-  <a href="https://ui.adsabs.harvard.edu/abs/1975ICRC....9.3360A/abstract" target="_blank" rel="noopener noreferrer"><button class="ads">ADS</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/1975_ICRC_Antonov.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
+  <a class="btn pdf" href="./Papers/Publications/1975_ICRC_Antonov_rus.pdf" target="_blank" rel="noopener noreferrer">pdf rus</a>
+  <a class="btn ads" href="https://ui.adsabs.harvard.edu/abs/1975ICRC....9.3360A/abstract" target="_blank" rel="noopener noreferrer">ADS</a>
 </p>
 
 
@@ -1307,8 +1215,8 @@
 <p class="article">О регистрации широких атмосферных ливней предельно высоких энергий
   / Бейсембаев Р. У., Вавилов Ю. Н. 
   // Краткие сообщения по физике, 1974, № 10, c.3-7.
-  <br class="inline">
-  <a href="./Papers/Publications/1974_КраткСообщПоФизике_Beisembaev.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/1974_КраткСообщПоФизике_Beisembaev.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
 </p>
 
 
@@ -1319,20 +1227,11 @@
 <p class="article">Возможный метод регистрации ШАЛ по черенковскому излучению, отраженному от заснеженной поверхности Земли
   / Чудаков А.Е. 
   // Экспериментальные методы исследования космических лучей сверхвысоких энергий, Материалы Всесоюзного симпозиума, Якутск, 19 - 23 июня 1972 г., Якутск (Отв. ред. Д. Д. Красильников) (Якутск: Якутский филиал СО АН СССР, Ин-т космофизических исследований и аэрономии, 1974) с. 69–74.
-  <br class="inline">
-  <a href="./Papers/Publications/1972_Chudakov.pdf" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
+  <br>
+  <a class="btn pdf" href="./Papers/Publications/1972_Chudakov.pdf" target="_blank" rel="noopener noreferrer">pdf</a>
 </p>
 
-
-<!-- шаблон 
-<p class="article">
-  / 
-  //
-  <br class="inline">
-  <a href="./Papers/Publications/" target="_blank" rel="noopener noreferrer"><button class="pdf">pdf</button></a>
-</p>
--->
- </main>
+</main>
  <footer>
   <p>&copy;&nbsp; 2026 &nbsp;
   <a href="https://github.com/bonvech/SPHERE_Project/" target="_blank" rel="noopener noreferrer">SPHERE project</a>
