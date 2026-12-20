@@ -1,0 +1,94 @@
+:root {
+  --bg-page: #fcfcfe;
+  --bg-article: aliceblue;
+  --border-article: #d7e7f2;
+  --bg-btn: #eee;
+  --bg-edn: #d6d6c0;
+  --bg-doi: #d6d6c0;
+  --bg-arxiv: #dfdfcc;
+  --bg-pdf: #e6e6e0;
+  --bg-ads: #d6d6c5;
+  --bg-online: #deded5;
+  --bg-sharedit: beige;
+  --bg-other: beige;
+  --bg-draft: #f5f0c8;
+  --bg-corr: #f7e6c8;
+  --bg-footer: #b4b4b5;
+  --text-main: #111;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  margin: 0;
+  line-height: 1.4;
+}
+
+main {
+  margin-left: 1em;
+  margin-right: 1em;
+}
+
+h1 {
+  text-align: center;
+}
+
+hr {
+  width: min(50em, 100%);
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.article {
+  border: 1px solid var(--border-article);
+  padding: 8px 10px;
+  border-radius: 10px;
+  background-color: var(--bg-article);
+  margin: 0 0 10px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 2px 8px;
+  margin: 2px 4px 2px 0;
+  border: 1px solid #999;
+  border-radius: 4px;
+  background: var(--bg-btn);
+  color: var(--text-main);
+  text-decoration: none;
+  font: inherit;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+.btn:hover,
+.btn:focus-visible {
+  filter: brightness(0.96);
+  outline: 2px solid #4a90e2;
+  outline-offset: 1px;
+}
+
+.edn { background-color: var(--bg-edn); }
+.doi { background-color: var(--bg-doi); }
+.arXiv { background-color: var(--bg-arxiv); }
+.pdf { background-color: var(--bg-pdf); }
+.ads { background-color: var(--bg-ads); }
+.online { background-color: var(--bg-online); }
+.sharedit { background-color: var(--bg-sharedit); }
+.other { background-color: var(--bg-other); }
+.draft { background-color: var(--bg-draft); }
+.corr { background-color: var(--bg-corr); }
+
+footer {
+  background-color: var(--bg-footer);
+  font-family: sans-serif;
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 10px 2em;
+}
+
+footer a {
+  color: inherit;
+}
